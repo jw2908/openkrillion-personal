@@ -1,0 +1,151 @@
+? Name a country that borders exactly one other country
+plankton: Portugal | Canada
+schooler: Denmark | Ireland | United Kingdom / UK / Britain / Great Britain | South Korea | Haiti | Dominican Republic | Monaco | Vatican City / Vatican | San Marino
+rare: Lesotho | Gambia / The Gambia | Qatar | Papua New Guinea / PNG
+deepcut: Brunei
+krillion: Timor-Leste / East Timor
+
+? Name a landlocked country
+plankton: Switzerland | Austria | Afghanistan | Mongolia | Bolivia
+schooler: Nepal | Hungary | Paraguay | Czechia / Czech Republic | Kazakhstan | Ethiopia | Luxembourg | Liechtenstein | Uganda | Zimbabwe | Zambia | Belarus | Slovakia | Serbia | Mali | Chad | Niger
+rare: Bhutan | Laos | Rwanda | Burundi | Malawi | Botswana | Lesotho | Andorra | San Marino | Vatican City / Vatican | Armenia | Moldova | North Macedonia / Macedonia | Kosovo | Uzbekistan | Kyrgyzstan | Tajikistan | Turkmenistan | Azerbaijan | South Sudan | Burkina Faso | Central African Republic / CAR
+deepcut: Eswatini / Swaziland
+
+? Name a country whose name ends in "stan"
+plankton: Afghanistan | Pakistan
+schooler: Kazakhstan | Uzbekistan
+rare: Turkmenistan
+deepcut: Tajikistan
+krillion: Kyrgyzstan
+
+? Name a US state that touches the Mississippi River
+plankton: Mississippi | Louisiana | Missouri
+schooler: Tennessee | Arkansas | Illinois | Minnesota
+rare: Iowa | Kentucky
+deepcut: Wisconsin
+
+? Name a US state that borders Canada
+plankton: Washington | Montana | Michigan | Alaska | New York
+schooler: Maine | Vermont | New Hampshire | Minnesota | North Dakota | Idaho
+rare: Ohio | Pennsylvania
+
+? Name a US state whose name does not contain the letter A
+plankton: Ohio | New York | Tennessee
+schooler: Mississippi | Illinois | Kentucky | Missouri | Oregon | New Jersey | Wisconsin
+rare: Vermont | Wyoming | New Mexico
+deepcut: Connecticut
+
+? Name a US state whose name contains a double letter
+plankton: Tennessee | Mississippi | Massachusetts
+schooler: Hawaii | Illinois | Missouri | Pennsylvania
+rare: Connecticut
+deepcut: Minnesota
+
+? Name a country with exactly four letters in its name
+plankton: Peru | Cuba | Iran | Iraq | Chad
+schooler: Fiji | Mali | Oman
+rare: Laos
+deepcut: Togo
+
+? Name a country whose name begins and ends with the same letter
+plankton: Australia | Austria | Argentina | Algeria
+schooler: Albania | Angola | Armenia | Andorra
+rare: Antigua and Barbuda
+krillion: Seychelles
+
+? Name a country that starts with the letter Z, Q, O or Y
+plankton: Zimbabwe | Qatar
+schooler: Zambia | Oman | Yemen
+
+? Name a capital city south of the equator
+plankton: Canberra | Buenos Aires | Wellington | Lima | Santiago
+schooler: Brasilia | Montevideo | Pretoria | Cape Town | Jakarta | Nairobi | La Paz | Asuncion
+rare: Quito | Luanda | Kinshasa | Harare | Lusaka | Windhoek | Antananarivo | Maputo | Dodoma | Kigali | Sucre | Bloemfontein | Port Moresby | Suva
+deepcut: Lilongwe | Gaborone | Maseru | Mbabane | Brazzaville | Gitega | Bujumbura | Moroni | Port Louis | Victoria | Dili | Honiara | Port Vila | Apia | Nuku'alofa / Nukualofa
+krillion: Funafuti | Lobamba | Yaren | Sao Tome
+
+? Name a sea (not an ocean)
+plankton: Mediterranean | Caribbean | Red Sea / Red | Black Sea / Black | Dead Sea / Dead
+schooler: Caspian | Baltic | North Sea / North | Arabian | South China Sea | Bering | Aegean | Adriatic | Sea of Japan / East Sea | Coral Sea / Coral
+rare: Tasman | Ionian | Tyrrhenian | Yellow Sea / Yellow | East China Sea | Sargasso | Barents | Irish Sea | Norwegian | Labrador | Sea of Okhotsk / Okhotsk | Philippine | Andaman | Aral | Sea of Galilee / Galilee | Salton | Weddell | Ross | Java | Celtic | Marmara | Azov
+deepcut: Ligurian | Balearic | Alboran | Kara | Laptev | East Siberian | Chukchi | Beaufort | Greenland Sea | White Sea | Sulu | Celebes | Banda | Timor | Arafura | Solomon | Bismarck | Wadden | Scotia | Amundsen | Bellingshausen | Levantine | Cretan
+krillion: Molucca | Flores | Savu | Halmahera | Seram | Bohol | Camotes | Sibuyan | Visayan | Thracian | Myrtoan | Lincoln Sea
+
+? Name an island nation
+plankton: Japan | Iceland | Madagascar | Cuba | Jamaica | New Zealand | Philippines
+schooler: Sri Lanka | Indonesia | Fiji | Malta | Cyprus | Maldives | Bahamas | Barbados | Singapore | Taiwan | Ireland | United Kingdom / UK
+rare: Mauritius | Seychelles | Samoa | Tonga | Bahrain | Trinidad and Tobago | Cape Verde / Cabo Verde | Vanuatu | Solomon Islands | Palau | Grenada | Dominica | Saint Lucia | Comoros
+deepcut: Kiribati | Tuvalu | Nauru | Marshall Islands | Micronesia | Sao Tome and Principe | Saint Vincent and the Grenadines | Saint Kitts and Nevis | Antigua and Barbuda
+
+? Name a river in Africa
+plankton: Nile | Congo
+schooler: Niger | Zambezi | Limpopo | Orange | White Nile | Blue Nile
+rare: Senegal | Ubangi | Kasai | Volta | Okavango | Gambia | Atbara | Shire
+deepcut: Benue | Juba | Shebelle | Rufiji | Cunene / Kunene | Ruvuma | Lualaba | Kagera | Sanaga
+krillion: Moulouya | Sebou | Chari | Ogooue | Tana
+
+? Name a river in Europe
+plankton: Thames | Seine | Danube | Rhine | Volga
+schooler: Tiber | Elbe | Loire | Po | Rhone | Shannon | Tagus | Dnieper | Vistula | Oder | Arno
+rare: Ebro | Douro | Garonne | Meuse / Maas | Moselle | Main | Severn | Ural | Don | Neva | Guadalquivir | Dniester | Tyne | Clyde | Liffey | Spree | Neckar | Inn | Drava | Sava
+deepcut: Scheldt | Weser | Ems | Marne | Somme | Dordogne | Tisza | Morava | Mur | Daugava | Neman | Pechora | Kama | Oka | Vltava | Isar
+krillion: Dee | Tweed | Lagan | Corrib | Tormes | Mondego | Aare | Reuss | Prut | Siret
+
+? Name a mountain range
+plankton: Rockies / Rocky Mountains | Himalayas | Alps | Andes | Appalachians
+schooler: Pyrenees | Urals | Sierra Nevada | Atlas | Carpathians | Cascades | Apennines | Alaska Range | Smoky Mountains / Great Smoky Mountains
+rare: Hindu Kush | Karakoram | Caucasus | Dolomites | Blue Ridge | Adirondacks | Tian Shan | Pamir / Pamirs | Drakensberg | Zagros | Great Dividing Range | Southern Alps | Brooks Range | Ozarks | Balkan Mountains | Scandinavian Mountains / Scandes
+deepcut: Altai | Kunlun | Transantarctic | Ruwenzori / Rwenzori | Taurus | Elburz / Alborz | Sierra Madre | Wasatch | Tetons | Bitterroot | Coast Mountains | Snowy Mountains | Vosges | Jura | Dinaric Alps | Tatra | Sudetes | Cantabrian
+krillion: Hengduan | Verkhoyansk | Chersky | Ellsworth | Ahaggar / Hoggar | Tibesti | Aïr | Sayan | Stanovoy
+
+? Name a famous desert
+plankton: Sahara | Gobi | Mojave | Antarctica / Antarctic
+schooler: Kalahari | Atacama | Sonoran | Arabian | Great Basin | Namib | Death Valley | Arctic
+rare: Chihuahuan | Thar | Taklamakan | Great Victoria | Simpson | Patagonian | Syrian | Negev | Rub al Khali / Empty Quarter | Painted Desert | Great Sandy
+deepcut: Karakum | Kyzylkum | Dasht-e Kavir | Dasht-e Lut | Gibson | Tanami | Strzelecki | Danakil | Ogaden | Black Rock | Colorado Desert | White Desert
+krillion: Accona | Tabernas | Bardenas Reales | Ordos | Kubuqi | Lençóis Maranhenses
+
+? Name a Canadian province or territory
+plankton: Ontario | Quebec | British Columbia / BC
+schooler: Alberta | Nova Scotia | Manitoba | Saskatchewan | Yukon | New Brunswick
+rare: Newfoundland and Labrador / Newfoundland | Prince Edward Island / PEI | Northwest Territories / NWT
+deepcut: Nunavut
+
+? Name an Australian state or territory
+plankton: New South Wales / NSW | Victoria | Queensland
+schooler: Western Australia / WA | South Australia / SA | Tasmania
+rare: Northern Territory / NT
+deepcut: Australian Capital Territory / ACT
+krillion: Jervis Bay Territory / Jervis Bay
+
+? Name a Japanese island or prefecture
+plankton: Tokyo | Osaka | Kyoto | Okinawa | Hokkaido
+schooler: Honshu | Kyushu | Shikoku | Hiroshima | Nagasaki | Kanagawa | Hyogo | Fukuoka | Aichi | Nara | Chiba
+rare: Saitama | Shizuoka | Fukushima | Miyagi | Niigata | Nagano | Ishikawa | Kagoshima | Kumamoto | Okayama | Gifu | Mie | Ibaraki | Tochigi | Gunma | Yamanashi | Aomori | Akita | Iwate | Yamagata | Toyama | Fukui | Shiga | Wakayama | Tottori | Shimane | Yamaguchi | Tokushima | Kagawa | Ehime | Kochi | Saga | Oita | Miyazaki
+deepcut: Sado | Yakushima | Awaji | Ishigaki | Iriomote | Miyako | Tsushima | Iki | Rishiri | Rebun | Amami Oshima
+krillion: Okinotorishima | Minamitorishima | Hashima / Gunkanjima / Battleship Island | Aogashima
+
+? Name a US state capital
+plankton: Sacramento | Austin | Albany | Boston | Atlanta | Denver | Phoenix | Honolulu | Nashville
+schooler: Tallahassee | Springfield | Columbus | Indianapolis | Salt Lake City | Richmond | Raleigh | Baton Rouge | Juneau | Santa Fe | Lansing | Harrisburg | Trenton | Madison | Saint Paul / St Paul | Olympia | Boise | Oklahoma City | Little Rock | Hartford | Providence | Annapolis | Dover
+rare: Montgomery | Jackson | Columbia | Frankfort | Charleston | Lincoln | Topeka | Des Moines | Jefferson City | Cheyenne | Helena | Bismarck | Pierre | Carson City | Salem | Concord | Montpelier | Augusta
+
+? Name a former name of a city
+plankton: Constantinople | Bombay | New Amsterdam | Peking / Peiping | Saigon
+schooler: Leningrad | Stalingrad | Byzantium | Edo | Calcutta | Madras | Rangoon | Petrograd
+rare: Batavia | Canton | Salisbury | Leopoldville | Mexico-Tenochtitlan / Tenochtitlan | Londinium | Lutetia | Eboracum | Pig's Eye | Yerba Buena | Bytown | Pile o' Bones | Astana
+deepcut: Nur-Sultan | Tsaritsyn | Königsberg | Danzig | Pressburg | Lemberg | Smyrna | Angora | Christiania | Tiflis | Port Phillip | Kristiania | Bangalore | Poona | Benares | Pondicherry | Thonburi | Nieuw Amsterdam
+krillion: Lourenço Marques / Lourenco Marques | Fort-Lamy | Bathurst | Stanleyville | Élisabethville | Hollandia | Usumbura | Frunze | Ashkhabad
+
+? Name a country that drives on the left
+plankton: United Kingdom / UK / England / Britain | Australia | Japan | India | Ireland | New Zealand
+schooler: South Africa | Jamaica | Thailand | Indonesia | Malaysia | Singapore | Hong Kong | Pakistan | Kenya | Cyprus | Malta | Barbados | Bahamas
+rare: Bangladesh | Sri Lanka | Nepal | Bhutan | Tanzania | Uganda | Zambia | Zimbabwe | Botswana | Namibia | Mozambique | Malawi | Lesotho | Eswatini / Swaziland | Mauritius | Seychelles | Fiji | Papua New Guinea | Trinidad and Tobago | Guyana | Suriname | Brunei | Macau | Maldives | Timor-Leste / East Timor
+deepcut: Samoa | Tonga | Kiribati | Tuvalu | Nauru | Solomon Islands | Saint Lucia | Grenada | Dominica | Antigua and Barbuda | Saint Kitts and Nevis | Saint Vincent and the Grenadines
+
+? Name a volcano
+plankton: Mount Vesuvius / Vesuvius | Mount St. Helens / St Helens | Mount Fuji / Fuji | Krakatoa / Krakatau | Etna / Mount Etna
+schooler: Kilauea | Mauna Loa | Mauna Kea | Yellowstone | Eyjafjallajökull / Eyjafjallajokull | Mount Pinatubo / Pinatubo | Kilimanjaro | Mount Rainier / Rainier | Stromboli | Tambora | Popocatepetl
+rare: Cotopaxi | Mount Pelée / Pelee | Hekla | Mount Erebus / Erebus | Nyiragongo | Ruapehu | Taupo | Mount Hood | Mount Shasta | Paricutin | Merapi | Sakurajima | Unzen | Laki | Santorini / Thera | Chimborazo | Ojos del Salado | Lassen
+deepcut: Novarupta | Mount Mazama / Crater Lake | Toba | Campi Flegrei | Ol Doinyo Lengai | Erta Ale | Hunga Tonga | Taal | Mayon | Kelud | Agung | Villarrica | Calbuco | Grimsvotn | Katla | Bardarbunga | Fagradalsfjall | Surtsey | Arenal | Fuego | Pacaya | Soufriere Hills | Mount Tarawera
+krillion: Tamu Massif | Olympus Mons | Ojos | Kick 'em Jenny | Axial Seamount | Loihi / Kamaʻehuakanaloa | Nevado del Ruiz | Huaynaputina | Changbaishan / Paektu

@@ -1,0 +1,212 @@
+# Format: "? prompt" then one line per tier. Answers split by "|", aliases after "/".
+# Tiers: plankton (everyone says it), schooler, rare, deepcut, krillion (the gem).
+
+? Name a noble gas
+plankton: Helium / He | Neon / Ne
+schooler: Argon / Ar | Krypton / Kr
+rare: Xenon / Xe
+deepcut: Radon / Rn
+krillion: Oganesson / Og
+
+? Name a mineral on the Mohs hardness scale
+plankton: Diamond | Quartz
+schooler: Talc | Topaz | Calcite
+rare: Gypsum | Corundum | Fluorite / Fluorspar
+deepcut: Apatite | Orthoclase / Orthoclase feldspar / Feldspar
+krillion: Moissanite
+
+? Name an element named after a person
+plankton: Einsteinium | Curium
+schooler: Nobelium | Mendelevium | Fermium
+rare: Rutherfordium | Copernicium | Lawrencium | Bohrium
+deepcut: Seaborgium | Meitnerium | Roentgenium | Flerovium
+krillion: Oganesson | Gadolinium | Samarium
+
+? Name an element named after a place
+plankton: Americium | Californium | Francium
+schooler: Germanium | Polonium | Europium | Berkelium
+rare: Gallium | Scandium | Ruthenium | Copper | Magnesium | Strontium | Tennessine
+deepcut: Yttrium | Ytterbium | Terbium | Erbium | Hafnium | Lutetium | Holmium | Thulium | Rhenium | Dubnium | Darmstadtium | Hassium | Nihonium | Moscovium | Livermorium | Manganese
+krillion: Arsenic
+
+? Name a chemical element whose symbol does not start with the same letter as its English name
+plankton: Gold / Au | Iron / Fe | Silver / Ag
+schooler: Lead / Pb | Sodium / Na | Potassium / K | Mercury / Hg
+rare: Copper / Cu | Tin / Sn
+deepcut: Antimony / Sb
+krillion: Tungsten / W
+
+? Name a bone in the human hand or wrist
+plankton: Phalanges / Phalanx / Finger bones | Metacarpals / Metacarpal
+schooler: Carpals / Carpal | Scaphoid
+rare: Hamate | Lunate | Capitate | Pisiform
+deepcut: Triquetrum / Triquetral | Trapezium | Trapezoid
+krillion: Sesamoid / Sesamoid bone
+
+? Name a bone in the human skull
+plankton: Jaw / Jawbone / Mandible | Cheekbone / Zygomatic
+schooler: Frontal | Parietal | Occipital | Temporal | Maxilla
+rare: Nasal | Sphenoid | Ethmoid | Hyoid
+deepcut: Lacrimal | Palatine | Vomer | Inferior nasal concha / Turbinate
+krillion: Stapes / Incus / Malleus / Stirrup / Anvil / Hammer
+
+? Name a muscle in the human body
+plankton: Biceps | Triceps | Abs / Abdominals | Heart
+schooler: Quadriceps / Quads | Hamstrings / Hamstring | Deltoid / Delts | Pectorals / Pecs / Pectoralis | Glutes / Gluteus maximus | Calf / Gastrocnemius | Diaphragm | Trapezius / Traps | Lats / Latissimus dorsi
+rare: Obliques | Soleus | Rhomboid / Rhomboids | Sartorius | Psoas | Rectus abdominis | Masseter | Sternocleidomastoid | Tongue | Serratus anterior
+deepcut: Piriformis | Gracilis | Teres major | Teres minor | Infraspinatus | Supraspinatus | Subscapularis | Temporalis | Platysma | Buccinator | Brachioradialis | Brachialis | Tibialis anterior | Erector spinae | Levator scapulae | Iliacus | Popliteus | Plantaris | Coracobrachialis | Anconeus | Zygomaticus | Orbicularis oculi | Orbicularis oris | Tensor fasciae latae | Palmaris longus
+krillion: Stapedius | Levator labii superioris alaeque nasi | Pyramidalis | Procerus | Risorius | Cremaster
+
+? Name an organ in the human body
+plankton: Heart | Brain | Lungs / Lung | Liver | Skin
+schooler: Kidney / Kidneys | Stomach | Pancreas | Intestines / Small intestine / Large intestine / Colon | Spleen
+rare: Gallbladder | Bladder | Appendix | Thyroid | Esophagus | Uterus | Tongue
+deepcut: Adrenal gland | Pituitary gland | Thymus | Pineal gland | Mesentery | Interstitium
+krillion: Tubarial glands
+
+? Name a planet or dwarf planet with rings
+plankton: Saturn
+schooler: Jupiter | Uranus
+rare: Neptune
+deepcut: Haumea
+krillion: Quaoar
+
+? Name a moon of Jupiter
+plankton: Europa | Io
+schooler: Ganymede | Callisto
+rare: Amalthea | Himalia
+deepcut: Thebe | Metis | Adrastea | Elara | Carme | Ananke | Pasiphae | Sinope | Leda | Lysithea
+krillion: Valetudo | Kore | Megaclite | Callirrhoe | Themisto
+
+? Name a moon of Saturn
+plankton: Titan
+schooler: Enceladus | Rhea | Iapetus | Mimas
+rare: Dione | Tethys | Hyperion | Phoebe
+deepcut: Pandora | Prometheus | Janus | Epimetheus | Atlas | Pan | Daphnis | Helene | Calypso | Telesto
+krillion: Ymir | Kiviuq | Skathi | Paaliaq | Siarnaq | Methone | Pallene | Anthe | Aegaeon
+
+? Name a moon of Uranus
+plankton: Titania | Oberon | Miranda
+schooler: Ariel | Umbriel
+rare: Puck | Juliet | Ophelia | Cordelia | Caliban
+deepcut: Portia | Bianca | Cressida | Desdemona | Rosalind | Belinda | Sycorax | Prospero
+krillion: Mab | Cupid | Perdita | Setebos | Stephano | Trinculo | Francisco | Margaret | Ferdinand
+
+? Name a dwarf planet
+plankton: Pluto
+schooler: Ceres | Eris
+rare: Makemake | Haumea
+deepcut: Sedna | Gonggong | Quaoar | Orcus
+krillion: Salacia | Varuna | Ixion
+
+? Name a type of cloud
+plankton: Cumulus | Cirrus | Stratus | Nimbus | Cumulonimbus / Thundercloud
+schooler: Nimbostratus | Altostratus | Altocumulus | Stratocumulus | Cirrostratus | Cirrocumulus
+rare: Lenticular | Mammatus | Shelf cloud / Shelf | Wall cloud | Funnel cloud | Noctilucent | Contrail
+deepcut: Asperitas | Kelvin-Helmholtz / Fluctus | Pileus / Cap cloud | Arcus | Roll cloud / Morning glory | Nacreous / Polar stratospheric | Pyrocumulus / Flammagenitus | Virga | Fallstreak hole / Cavum | Castellanus
+krillion: Velum | Incus | Floccus | Undulatus | Homogenitus | Murus | Cataractagenitus
+
+? Name a bird that cannot fly
+plankton: Penguin | Ostrich | Emu
+schooler: Kiwi | Dodo | Cassowary
+rare: Rhea | Kakapo | Takahe | Moa | Great auk
+deepcut: Weka | Steamer duck | Flightless cormorant / Galapagos cormorant | Elephant bird | Guam rail
+krillion: Inaccessible Island rail | Titicaca grebe | Kagu
+
+? Name a deep-sea creature
+plankton: Anglerfish | Giant squid | Blobfish
+schooler: Vampire squid | Gulper eel / Pelican eel | Viperfish | Dumbo octopus | Goblin shark | Frilled shark | Giant isopod | Colossal squid
+rare: Barreleye | Fangtooth | Tube worm / Giant tube worm | Hatchetfish | Lanternfish | Oarfish | Sea pig | Yeti crab | Greenland shark | Megamouth shark | Siphonophore | Dragonfish
+deepcut: Black swallower | Pompeii worm | Coffinfish | Tripod fish | Cookiecutter shark | Bristlemouth | Glass sponge | Stoplight loosejaw | Telescope octopus | Snailfish / Mariana snailfish | Chimaera / Ghost shark / Ratfish | Sixgill shark | Glass squid
+krillion: Scaly-foot snail | Osedax / Bone-eating worm / Zombie worm | Venus flytrap anemone | Cock-eyed squid | Cusk eel
+
+? Name a type of whale
+plankton: Blue whale / Blue | Humpback | Killer whale / Orca | Sperm whale / Sperm
+schooler: Beluga | Narwhal | Gray whale / Grey whale / Gray | Right whale / Right | Bowhead | Fin whale / Fin | Minke
+rare: Pilot whale / Pilot | Sei | Bryde's whale / Brydes | False killer whale | Cuvier's beaked whale / Beaked whale
+deepcut: Pygmy sperm whale | Dwarf sperm whale | Pygmy killer whale | Melon-headed whale | Blainville's beaked whale | Sowerby's beaked whale | Bottlenose whale | Baird's beaked whale | Omura's whale | Pygmy right whale
+krillion: Spade-toothed whale | Rice's whale | Strap-toothed whale | Shepherd's beaked whale | Ginkgo-toothed beaked whale | True's beaked whale | Stejneger's beaked whale | Deraniyagala's beaked whale
+
+? Name a layer or zone of the ocean
+plankton: Sunlight zone / Epipelagic | Midnight zone / Bathypelagic | Twilight zone / Mesopelagic
+schooler: Abyssal zone / Abyss / Abyssopelagic | Hadal zone / Trenches / Hadopelagic | Intertidal zone / Intertidal
+rare: Pelagic | Benthic | Neritic | Littoral | Photic zone / Euphotic | Aphotic zone
+deepcut: Thermocline | Halocline | Pycnocline | Continental shelf | Continental slope
+krillion: Bathyal zone | Sublittoral | Demersal | Oceanic zone
+
+? Name a dinosaur
+plankton: Tyrannosaurus / T rex / T-rex | Triceratops | Velociraptor / Raptor | Stegosaurus | Brachiosaurus
+schooler: Spinosaurus | Ankylosaurus | Diplodocus | Pterodactyl / Pteranodon | Allosaurus | Parasaurolophus | Iguanodon | Apatosaurus | Brontosaurus | Dilophosaurus | Pachycephalosaurus | Giganotosaurus | Carnotaurus
+rare: Compsognathus | Gallimimus | Oviraptor | Deinonychus | Therizinosaurus | Argentinosaurus | Utahraptor | Baryonyx | Microraptor | Protoceratops | Maiasaura | Edmontosaurus | Styracosaurus | Archaeopteryx | Coelophysis | Mosasaurus
+deepcut: Amargasaurus | Nigersaurus | Mamenchisaurus | Deinocheirus | Kentrosaurus | Ouranosaurus | Suchomimus | Carcharodontosaurus | Mapusaurus | Dreadnoughtus | Patagotitan | Sinosauropteryx | Psittacosaurus | Kosmoceratops | Einiosaurus | Corythosaurus | Lambeosaurus | Herrerasaurus | Eoraptor | Plateosaurus | Troodon
+krillion: Micropachycephalosaurus | Irritator | Halszkaraptor | Yi qi | Zuul | Borealopelta | Masiakasaurus | Mei long | Bambiraptor | Dracorex | Nemicolopterus | Qianzhousaurus / Pinocchio rex
+
+? Name an animal that is a marsupial
+plankton: Kangaroo | Koala | Opossum / Possum
+schooler: Wallaby | Wombat | Tasmanian devil | Sugar glider
+rare: Quokka | Bandicoot | Numbat | Bilby | Tasmanian tiger / Thylacine | Wallaroo | Tree kangaroo
+deepcut: Quoll | Pademelon | Potoroo | Bettong | Cuscus | Antechinus | Dunnart | Marsupial mole | Kowari
+krillion: Monito del monte | Shrew opossum | Honey possum / Noolbenger | Kultarr
+
+? Name a venomous animal
+plankton: Snake / Rattlesnake / Cobra | Spider / Black widow | Scorpion | Jellyfish
+schooler: Box jellyfish | Bee | Wasp | Stonefish | Black mamba | Brown recluse | Blue-ringed octopus | Komodo dragon | King cobra | Taipan / Inland taipan
+rare: Platypus | Gila monster | Cone snail | Lionfish | Sea snake | Funnel-web spider | Stingray | Centipede | Irukandji jellyfish | Fire ant
+deepcut: Slow loris | Solenodon | Short-tailed shrew / Shrew | Mexican beaded lizard | Portuguese man o' war | Geography cone | Platypus spur
+krillion: Vampire bat | Hooded pitohui | Blarina
+
+? Name a phobia by its "-phobia" name
+plankton: Arachnophobia | Claustrophobia | Acrophobia | Agoraphobia
+schooler: Xenophobia | Hydrophobia | Trypophobia | Coulrophobia | Homophobia | Nyctophobia | Aerophobia / Aviophobia | Germaphobia / Mysophobia | Hippopotomonstrosesquippedaliophobia
+rare: Ophidiophobia | Cynophobia | Glossophobia | Triskaidekaphobia | Emetophobia | Thanatophobia | Nomophobia | Trypanophobia | Hemophobia | Technophobia | Photophobia | Pyrophobia | Entomophobia | Astraphobia / Brontophobia
+deepcut: Ailurophobia | Pogonophobia | Paraskevidekatriaphobia | Omphalophobia | Chronophobia | Philophobia | Gamophobia | Ergophobia | Ornithophobia | Ichthyophobia | Odontophobia / Dentophobia | Iatrophobia | Nosophobia | Lepidopterophobia | Thalassophobia | Megalophobia | Selenophobia | Anuptaphobia | Phonophobia
+krillion: Arachibutyrophobia | Pteronophobia | Hylophobia | Ombrophobia | Xanthophobia | Turophobia | Alektorophobia | Chiroptophobia
+
+? Name a constellation
+plankton: Orion | Ursa Major / Big Dipper / Great Bear | Ursa Minor / Little Dipper / Little Bear | Cassiopeia
+schooler: Leo | Scorpius / Scorpio | Taurus | Gemini | Cancer | Virgo | Libra | Sagittarius | Capricornus / Capricorn | Aquarius | Pisces | Aries | Draco | Pegasus | Andromeda | Cygnus | Perseus | Hercules
+rare: Lyra | Aquila | Canis Major | Canis Minor | Crux / Southern Cross | Centaurus | Ophiuchus | Bootes | Corona Borealis | Cepheus | Auriga | Hydra | Lepus | Columba | Phoenix | Monoceros
+deepcut: Camelopardalis | Lynx | Vulpecula | Delphinus | Sagitta | Triangulum | Corvus | Crater | Sextans | Fornax | Sculptor | Eridanus | Puppis | Vela | Carina | Pavo | Tucana | Grus | Lupus | Ara | Norma | Corona Australis | Lacerta | Equuleus | Coma Berenices | Canes Venatici | Leo Minor | Serpens | Scutum | Cetus | Piscis Austrinus | Musca | Chamaeleon | Dorado | Volans
+krillion: Microscopium | Telescopium | Horologium | Reticulum | Antlia | Pyxis | Caelum | Pictor | Octans | Mensa | Circinus | Apus | Indus | Hydrus | Triangulum Australe
+
+? Name a part of a flower
+plankton: Petal | Stem | Pollen
+schooler: Stamen | Pistil | Sepal | Anther | Stigma
+rare: Ovary | Style | Filament | Carpel | Receptacle | Nectary
+deepcut: Ovule | Pedicel | Peduncle | Bract | Corolla | Calyx | Tepal
+krillion: Androecium | Gynoecium | Perianth | Funiculus
+
+? Name a type of rock
+plankton: Granite | Marble | Limestone | Sandstone
+schooler: Basalt | Obsidian | Slate | Shale | Pumice | Quartzite | Igneous | Sedimentary | Metamorphic | Flint
+rare: Gneiss | Schist | Conglomerate | Chalk | Coal | Lava rock / Scoria | Tuff | Breccia | Andesite | Rhyolite | Dolomite | Soapstone
+deepcut: Gabbro | Diorite | Peridotite | Phyllite | Mudstone | Siltstone | Travertine | Chert | Komatiite | Eclogite | Migmatite | Hornfels
+krillion: Kimberlite | Anorthosite | Lamprophyre | Mylonite | Coquina | Tillite
+
+? Name a nut (culinary)
+plankton: Peanut | Almond | Walnut | Cashew
+schooler: Pecan | Pistachio | Hazelnut / Filbert | Macadamia | Brazil nut | Coconut | Chestnut
+rare: Pine nut / Pignoli | Acorn | Hickory nut | Beech nut
+deepcut: Kola nut / Cola nut | Candlenut | Pili nut | Butternut | Betel nut / Areca nut | Tiger nut | Baru nut
+krillion: Monkey puzzle nut | Bunya nut | Marula | Sapucaia / Paradise nut
+
+? Name a citrus fruit
+plankton: Orange | Lemon | Lime | Grapefruit
+schooler: Tangerine | Clementine | Mandarin | Kumquat | Blood orange | Pomelo
+rare: Yuzu | Satsuma | Key lime | Citron | Bergamot | Ugli fruit | Tangelo | Meyer lemon | Kaffir lime / Makrut lime
+deepcut: Finger lime | Calamansi / Calamondin | Buddha's hand | Sudachi | Dekopon / Sumo / Sumo citrus | Minneola | Mandarinquat
+krillion: Kabosu | Etrog | Rangpur | Limequat | Chinotto | Hassaku
+
+? Name a fruit that is botanically a berry
+plankton: Banana | Grape | Tomato | Blueberry
+schooler: Cranberry | Avocado | Kiwi / Kiwifruit | Eggplant / Aubergine | Watermelon | Pumpkin
+rare: Cucumber | Pepper / Bell pepper / Chili | Gooseberry | Currant / Blackcurrant / Redcurrant | Persimmon | Pomegranate | Guava | Papaya | Lemon | Orange
+deepcut: Huckleberry | Lingonberry | Elderberry | Date | Passion fruit | Coffee cherry
+krillion: Feijoa | Lucuma | Jabuticaba | Tomatillo
+
+? Name a vegetable that is botanically a fruit
+plankton: Tomato | Cucumber | Avocado | Pepper / Bell pepper
+schooler: Eggplant / Aubergine | Zucchini / Courgette | Pumpkin | Squash | Olive | Corn
+rare: Okra | Green beans / Green bean / String beans | Peas / Pea pod | Chili pepper / Chili / Jalapeno | Butternut squash
+deepcut: Chayote | Tomatillo | Bitter melon / Bitter gourd | Luffa | Snow peas | Pattypan squash
+krillion: Kabocha | Breadfruit | Jackfruit | Ackee

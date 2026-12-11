@@ -1,0 +1,94 @@
+? Name a palindrome word
+plankton: Racecar | Level | Kayak | Mom | Dad | Wow | Noon
+schooler: Radar | Civic | Madam | Refer | Rotor | Stats | Tenet | Pop | Eye | Peep | Toot | Deed | Did | Nun | Gag | Bob | Anna | Hannah | Otto | Poop | Boob | Sis | Pup | Tot
+rare: Redder | Reviver | Deified | Rotator | Repaper | Solos | Sagas | Minim | Sexes | Kook | Pip | Bib | Ere | Ewe | Huh | Hah | Tit | Aha | Ala | Mum | Pap | Pep | Sees
+deepcut: Malayalam | Detartrated | Rotavator | Releveler | Semes | Shahs | Kinnikinnik | Murdrum
+krillion: Tattarrattat | Saippuakivikauppias | Aibohphobia
+
+? Name a word that ends in "gry"
+plankton: Angry | Hungry
+krillion: Aggry | Puggry | Meagry | Conyngry
+
+? Name a word with a Q that is not followed by a U
+plankton: Iraq | Qatar
+schooler: Qi | Qat | Burqa | Niqab | Qwerty | Qigong | Faqir
+rare: Qoph | Tranq | Qanat | Sheqel | Qadi | Qaid | Talaq | Waqf | Qintar | Qindar | Coq | Cinq | Qabala | Qibla | Qorma | Qursh
+deepcut: Umiaq | Buqsha | Mbaqanga | Inqilab | Qawwali | Qasida | Qiviut | Qajaq
+krillion: Iqaluit | Nastaliq | Shoqa | Qepiq
+
+? Name a word that contains all five vowels exactly once
+plankton: Education | Sequoia
+schooler: Facetious | Abstemious | Dialogue | Favourite / Favorite | Behaviour | Precaution | Regulation | Equation | Automobile | Mendacious | Ultraviolet
+rare: Sacrilegious | Unsociable | Nefarious | Pneumonia | Euphoria
+deepcut: Abstentious | Arsenious | Caesious | Duoliteral
+krillion: Uncomplimentary | Subcontinental
+
+? Name a word that has three consecutive double letters
+plankton: Bookkeeper | Bookkeeping
+schooler: Bookkeepers
+krillion: Subbookkeeper
+
+? Name an English word borrowed from Japanese
+plankton: Sushi | Karaoke | Tsunami | Emoji | Anime | Ninja
+schooler: Origami | Karate | Samurai | Haiku | Manga | Tycoon | Futon | Bonsai | Sake | Tofu | Ramen | Wasabi | Umami | Kimono | Judo | Sumo | Geisha | Teriyaki | Tempura | Honcho | Kamikaze | Zen
+rare: Rickshaw | Edamame | Sudoku | Kawaii | Otaku | Shogun | Bento | Hibachi | Miso | Sashimi | Udon | Soba | Matcha | Ikebana | Kabuki | Bokeh | Shiitake | Satsuma | Tatami | Dojo | Sensei | Kudzu | Mikado | Ninja | Sayonara | Banzai | Ronin | Sumi | Tanuki | Kaiju | Koi | Wabi-sabi | Ikigai | Kaizen | Kintsugi
+deepcut: Skosh | Shiatsu | Reiki | Soroban | Netsuke | Inro | Zaibatsu | Keiretsu | Hikikomori | Karoshi | Shinkansen | Pachinko | Tamagotchi | Mochi | Yuzu | Natto | Dashi | Panko | Shoyu | Kombu | Nori | Daikon | Furoshiki | Tabi | Obi | Gaijin
+krillion: Kirin | Ryokan | Shibori | Tsundoku | Komorebi | Mottainai | Shinrin-yoku | Kakemono | Makimono
+
+? Name an English word that comes from Arabic
+plankton: Algebra | Coffee | Alcohol | Sugar | Zero
+schooler: Algorithm | Cotton | Safari | Lemon | Orange | Candy | Magazine | Sofa | Giraffe | Mattress | Admiral | Assassin | Jar | Syrup | Spinach | Hazard | Tariff | Monsoon | Saffron | Hummus | Falafel | Sultan | Harem | Genie | Henna | Mosque
+rare: Alchemy | Alkali | Elixir | Average | Arsenal | Cipher | Zenith | Nadir | Azimuth | Talisman | Lute | Gazelle | Albatross | Artichoke | Apricot | Tamarind | Carafe | Alcove | Tabby | Ream | Muslin | Damask | Gauze | Sherbet | Sequin | Caliber | Check / Checkmate | Racket | Typhoon | Mohair | Taboule
+deepcut: Almanac | Cumin | Carmine | Lilac | Hazard | Saluki | Jerboa | Fennec | Tarragon | Aubergine | Alfalfa | Mascara | Douane | Arabesque | Calibre | Carat | Elixir | Fakir | Ghoul | Hashish | Jinn | Minaret | Muezzin | Sheikh | Vizier | Mufti | Nizam
+krillion: Aldebaran | Betelgeuse | Rigel | Algol | Fomalhaut | Deneb | Vega | Altair | Saker
+
+? Name a word that is spelled the same in English and Spanish
+plankton: Hospital | Animal | Hotel | Chocolate | Doctor
+schooler: Radio | Piano | Hotel | Idea | Cereal | Error | Color | Natural | Normal | Final | Plural | Popular | Tropical | Total | Actor | Motor | Terror | Horror | Banana | Patio | Taco | Burro | Mosquito | Tornado | Canal | General | Gas | Fatal | Mental | Vital | Real | Rural | Local | Brutal | Usual | Hospital | Visual | Cruel
+rare: Superior | Inferior | Interior | Exterior | Director | Factor | Sector | Vector | Tractor | Alcohol | Capital | Crucial | Social | Sensual | Animal | Festival | Metal | Panel | Hotel | Control | Club | Fan | Bar | Plaza | Drama | Coma | Panorama | Trauma | Dogma | Lava | Gala | Sofa | Opera | Era | Area | Agenda | Propaganda | Veranda | Mama | Papa | Pasta | Pizza | Tapas | Salsa | Burrito | Nachos | Chili | Fiesta | Siesta | Patio | Rodeo
+deepcut: Incisor | Inspector | Pastor | Rector | Humor | Rigor | Vigor | Favor | Error | Honor | Valor | Tumor | Rumor | Clamor | Fervor | Candor | Furor | Pallor | Sopor | Torpor
+
+? Name a collective noun for a group of animals
+plankton: Pack | Herd | Flock | School | Swarm | Pride | Pod
+schooler: Murder / Murder of crows | Gaggle | Colony | Litter | Hive | Troop | Parliament / Parliament of owls | Army | Den | Nest | Shoal | Brood | Drove | Team | Bevy | Covey | Fleet
+rare: Murmuration | Unkindness | Crash | Tower | Dazzle | Bloat | Business | Ambush | Conspiracy | Parade | Skulk | Charm | Cackle | Prickle | Mischief | Sleuth / Sloth | Kaleidoscope | Smack | Bale | Rhumba | Clowder | Kindle | Flamboyance | Wake | Committee | Convocation | Raft | Romp | Exaltation | Cast | Siege | Leap | Knot | Lounge | Gang | Stand | Caravan | Clutter
+deepcut: Implausibility | Obstinacy | Shrewdness | Descent | Venue | Drift | Sounder | Labor | Cete | Husk | Murmuration | Muster | Ostentation | Pandemonium | Scold | Ballet | Coalition | Glaring | Fever | Harem | Intrusion | Plague | Sord | Paddling | Barren | Rafter | Richness | Rookery | Huddle | Bask
+krillion: Quiver | Bouquet | Fesnyng | Bazaar | Nye | Murder | Mustering | Hover | Steam | Thunder | Destruction | Parcel | Dray | Scurry
+
+? Name a word that has a silent letter at the start
+plankton: Knife | Knee | Know | Write | Honest | Hour
+schooler: Knight | Knock | Knot | Knit | Knob | Knuckle | Wrong | Wrist | Wrap | Wreck | Wrestle | Wren | Gnome | Gnat | Gnaw | Psychology | Psychic | Pneumonia | Honor | Heir | Herb | Whole | Who | Whom | Whose
+rare: Pseudonym | Psalm | Ptarmigan | Pterodactyl | Mnemonic | Gnu | Gnocchi | Wrinkle | Wrath | Wraith | Wright | Writhe | Knave | Knack | Knapsack | Knead | Knell | Knelt | Knickers | Psoriasis | Ptomaine | Gnostic | Honorarium | Hourglass
+deepcut: Czar | Tsar | Tsunami | Pfennig | Ctenophore | Mnemonist | Gneiss | Gnarl | Knish | Knout | Wroth | Wrack | Wrasse | Wrung | Pshaw | Phthisis | Bdellium | Djinn | Llama
+krillion: Phthalate | Xylophone | Xenon | Xerox | Euouae | Aisle | Island | Isle
+
+? Name a word that rhymes with "orange"
+plankton: Door hinge
+schooler: Sporange
+rare: Blorenge
+krillion: Gorringe | Oringe
+
+? Name a word containing "x" that is not at the start or the end
+plankton: Taxi | Oxygen | Exit | Example | Next | Text | Mixed
+schooler: Exercise | Exam | Expert | Explain | Excited | Extra | Extreme | Toxic | Maximum | Galaxy | Luxury | Saxophone | Pixel | Taxes | Boxer | Mexico | Texas | Sixty | Fixed | Anxiety | Flexible | Complexity | Oxford | Proxy
+rare: Axiom | Axolotl | Hexagon | Doxology | Paradoxical | Taxidermy | Vexillology | Juxtapose | Fluxional | Coxswain | Buxom | Dextrous | Sextant | Textile | Toxin | Plexus | Laxative | Lexicon | Noxious | Obnoxious | Coaxial | Exodus | Exotic | Exhume
+deepcut: Xanthoxylum | Fixate | Hoaxer | Saxifrage | Taxonomy | Pyxis | Oxymoron | Vixen | Nexus | Myxomatosis | Asphyxia | Epoxy | Exegesis | Exiguous | Exsanguinate | Excoriate | Exculpate | Exacerbate
+krillion: Ixnay | Quixotic | Sphinxes | Coxcomb | Maxillofacial
+
+? Name a word that becomes a new word when you add an S at the front
+plankton: Hot / Shot | Mile / Smile | Pin / Spin | Top / Stop | Low / Slow | Wing / Swing
+schooler: Hop / Shop | Car / Scar | Cool / School | Tar / Star | Kill / Skill | Now / Snow | Mall / Small | Lip / Slip | Lap / Slap | Ink / Sink | Pot / Spot | Nap / Snap | Wear / Swear | Pear / Spear | Hoe / Shoe | Mart / Smart | Lice / Slice | Pain / Spain | Cream / Scream | Tone / Stone | Tick / Stick | Wipe / Swipe | Wine / Swine | Pray / Spray | Cold / Scold | Ash / Sash | Hare / Share | Trip / Strip | Tray / Stray | Lid / Slid
+rare: Late / Slate | Lumber / Slumber | Laughter / Slaughter | Cape / Scape | Wallow / Swallow | Train / Strain | Wept / Swept | Mother / Smother | Nag / Snag | Wag / Swag | Ham / Sham | Hunt / Shunt | Pout / Spout | Talk / Stalk | Hove / Shove | Crew / Screw | Weep / Sweep | Lather / Slather | Lander / Slander | Witch / Switch | Word / Sword | Wan / Swan
+deepcut: Have / Shave | Ever / Sever | Even / Seven | Elves / Selves | Pacific / Specific | Crabble / Scrabble | Ample / Sample | Table / Stable | Tamp / Stamp | Pine / Spine | Quash / Squash | Quire / Squire | Quint / Squint | Quid / Squid
+
+? Name a word that's a "portmanteau" of two other words
+plankton: Brunch | Smog | Motel | Spork
+schooler: Emoticon | Podcast | Blog | Webinar | Sitcom | Infomercial | Frenemy | Bromance | Hangry | Chillax | Staycation | Mockumentary | Labradoodle | Liger | Jeggings | Edutainment | Glamping | Workaholic | Camcorder | Modem | Pixel | Electrocute | Guesstimate | Breathalyzer | Brexit | Ginormous | Humongous
+rare: Skort | Mansplain | Cyborg | Netiquette | Malware | Bit | Phablet | Bollywood | Spanglish | Chunnel | Wikipedia | Velcro | Tanzania | Interpol | Fortnight | Cosplay | Muppet | Skype | Snowmageddon | Sharknado | Cronut | Zonkey | Wholphin | Cattalo | Tigon | Agitprop | Amtrak | Medicare
+deepcut: Slithy | Mimsy | Chortle | Galumph | Gerrymander | Squiggle | Splatter | Flounder | Twirl | Clash | Flare | Glimmer | Slosh | Scurry | Moped | Taxicab | Simulcast | Avionics | Bionic | Gasohol | Mumblecore
+krillion: Brangelina | Bennifer | Texarkana | Delmarva | Calexico | Pennsyltucky | Swatch | Tanzania
+
+? Name an anagram of the word "listen"
+plankton: Silent
+schooler: Enlist | Tinsel | Inlets
+deepcut: Elints

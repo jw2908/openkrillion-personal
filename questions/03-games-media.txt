@@ -1,0 +1,130 @@
+? Name a Mario Kart item
+plankton: Banana | Green shell | Red shell | Blue shell / Spiny shell | Mushroom
+schooler: Star | Lightning / Lightning bolt | Bob-omb / Bomb | Bullet Bill | Golden mushroom | Triple mushrooms | Fake item box | Blooper
+rare: Coin | Triple bananas | Triple green shells | Triple red shells | Boo | Mega mushroom | POW block | Fire flower | Boomerang flower | Piranha plant | Super horn | Thunder cloud
+deepcut: Crazy eight | Feather | Super leaf | Giant banana | Ice flower | Golden dash mushroom | Heart
+krillion: Chain Chomp | Yoshi egg | Birdo egg | Bowser shell | Hammer
+
+? Name a Minecraft mob
+plankton: Creeper | Zombie | Skeleton | Enderman | Spider
+schooler: Villager | Ender Dragon | Wither | Pig | Cow | Sheep | Chicken | Iron golem | Slime | Witch | Ghast | Blaze | Piglin | Wolf | Horse | Cat
+rare: Warden | Axolotl | Phantom | Drowned | Husk | Stray | Wither skeleton | Magma cube | Guardian | Elder guardian | Shulker | Pillager | Vindicator | Evoker | Ravager | Hoglin | Strider | Silverfish | Endermite | Cave spider | Snow golem | Mooshroom | Llama | Panda | Fox | Bee | Goat | Frog | Allay | Sniffer | Dolphin | Turtle | Polar bear | Parrot | Ocelot | Wandering trader
+deepcut: Vex | Zoglin | Piglin brute | Glow squid | Tadpole | Camel | Breeze | Bogged | Armadillo | Trader llama | Mule | Donkey | Skeleton horse | Zombie horse | Pufferfish | Tropical fish | Cod | Salmon | Bat | Squid | Rabbit | Creaking | Happy ghast
+krillion: Illusioner | Giant | Zombie villager | Chicken jockey | Spider jockey | Killer bunny | Agent | NPC
+
+? Name a Pokemon type
+plankton: Fire | Water | Grass | Electric
+schooler: Psychic | Fighting | Ice | Ground | Rock | Flying | Poison | Normal | Bug | Ghost | Dragon
+rare: Dark | Steel | Fairy
+krillion: Stellar | ??? / Mystery / Curse type | Bird
+
+? Name a Pokemon that is Bug type
+plankton: Caterpie | Butterfree | Scyther | Beedrill
+schooler: Metapod | Weedle | Kakuna | Pinsir | Heracross | Scizor | Paras | Parasect | Venonat | Venomoth | Ledyba | Spinarak | Ariados | Yanma | Shuckle
+rare: Wurmple | Silcoon | Beautifly | Cascoon | Dustox | Nincada | Ninjask | Shedinja | Volbeat | Illumise | Kricketot | Kricketune | Burmy | Wormadam | Mothim | Combee | Vespiquen | Yanmega | Sewaddle | Leavanny | Venipede | Whirlipede | Scolipede | Karrablast | Escavalier | Joltik | Galvantula | Shelmet | Accelgor | Durant | Larvesta | Volcarona | Genesect
+deepcut: Scatterbug | Spewpa | Vivillon | Grubbin | Charjabug | Vikavolt | Cutiefly | Ribombee | Dewpider | Araquanid | Wimpod | Golisopod | Buzzwole | Pheromosa | Blipbug | Dottler | Orbeetle | Nymble | Lokix | Rellor | Rabsca | Tarountula | Spidops | Kleavor | Slither Wing
+krillion: Frosmoth | Snom | Anorith | Armaldo | Surskit | Masquerain
+
+? Name a James Bond film
+plankton: Goldfinger | Skyfall | Casino Royale | GoldenEye / Golden Eye
+schooler: Dr. No / Dr No | From Russia with Love | Thunderball | Spectre | No Time to Die | Quantum of Solace | Die Another Day | Tomorrow Never Dies | The World Is Not Enough | Moonraker | Live and Let Die | The Spy Who Loved Me
+rare: You Only Live Twice | Diamonds Are Forever | The Man with the Golden Gun | For Your Eyes Only | Octopussy | A View to a Kill | The Living Daylights | Licence to Kill / License to Kill
+deepcut: On Her Majesty's Secret Service
+krillion: Never Say Never Again
+
+? Name a Beatles album
+plankton: Abbey Road | Sgt. Pepper's Lonely Hearts Club Band / Sgt Pepper | Revolver | The White Album / White Album / The Beatles | Let It Be
+schooler: Rubber Soul | Help! / Help | A Hard Day's Night | Yellow Submarine | Magical Mystery Tour | Please Please Me
+rare: With the Beatles | Beatles for Sale | 1 / The Beatles 1 | Past Masters | Anthology | Love
+deepcut: Meet the Beatles! / Meet the Beatles | Introducing the Beatles | Yesterday and Today | Beatles '65 | Something New | The Beatles' Second Album / Second Album | Beatles VI | Let It Be... Naked / Let It Be Naked
+krillion: Hey Jude | The Early Beatles | 1962-1966 / Red Album | 1967-1970 / Blue Album
+
+? Name a Pixar movie
+plankton: Toy Story | Finding Nemo | Up | Cars | Inside Out | Monsters, Inc. / Monsters Inc
+schooler: The Incredibles / Incredibles | Ratatouille | WALL-E / Wall-E | Coco | Brave | Soul | Luca | A Bug's Life | Finding Dory | Toy Story 2 | Toy Story 3 | Toy Story 4 | Inside Out 2 | Incredibles 2 | Cars 2 | Cars 3 | Monsters University
+rare: Turning Red | Onward | Elemental | The Good Dinosaur | Lightyear | Elio
+deepcut: Luxo Jr. / Luxo Jr | Geri's Game | La Luna | Bao | Piper | For the Birds | Partly Cloudy | Lava
+krillion: Knick Knack | Tin Toy | Red's Dream | The Adventures of André and Wally B. / Andre and Wally B
+
+? Name a Studio Ghibli film
+plankton: Spirited Away | My Neighbor Totoro / Totoro | Howl's Moving Castle
+schooler: Princess Mononoke | Kiki's Delivery Service | Ponyo | Castle in the Sky / Laputa | Nausicaä of the Valley of the Wind / Nausicaa | The Boy and the Heron | Grave of the Fireflies
+rare: The Wind Rises | Porco Rosso | Arrietty / The Secret World of Arrietty | Whisper of the Heart | The Cat Returns | Tales from Earthsea | From Up on Poppy Hill | When Marnie Was There | The Tale of the Princess Kaguya / Princess Kaguya
+deepcut: Only Yesterday | Pom Poko | My Neighbors the Yamadas | Ocean Waves | Earwig and the Witch | The Red Turtle
+krillion: On Your Mark | Mei and the Kittenbus | Boro the Caterpillar | Ghiblies
+
+? Name a Simpsons character who is not a member of the Simpson family
+plankton: Ned Flanders / Flanders | Mr. Burns / Burns | Moe | Krusty / Krusty the Clown | Milhouse | Apu
+schooler: Smithers | Barney | Chief Wiggum / Wiggum | Ralph Wiggum / Ralph | Principal Skinner / Skinner | Nelson | Sideshow Bob | Comic Book Guy | Otto | Lenny | Carl | Mrs. Krabappel / Edna Krabappel | Groundskeeper Willie / Willie | Dr. Hibbert | Troy McClure | Kang | Kodos
+rare: Patty | Selma | Martin Prince / Martin | Itchy | Scratchy | Fat Tony | Professor Frink / Frink | Hans Moleman | Reverend Lovejoy | Mayor Quimby / Quimby | Superintendent Chalmers / Chalmers | Lionel Hutz | Dr. Nick | Cletus | Disco Stu | Sideshow Mel | Gil | Kent Brockman | Rod Flanders | Todd Flanders | Jimbo | Dolph | Kearney | Lunchlady Doris | Bumblebee Man | Duffman | Mr. Largo | Snake | Jasper | Old Jewish Man
+deepcut: Uter | Database | Sherri | Terri | Lewis | Wendell | Captain McCallister / Sea Captain | Brandine | Artie Ziff | Rainier Wolfcastle | Hank Scorpio | Frank Grimes / Grimey | Lurleen Lumpkin | Gil Gunderson | Agnes Skinner | Luann Van Houten | Kirk Van Houten | Dewey Largo | Judge Snyder | Blinky | Herman | Raphael | Squeaky Voiced Teen
+krillion: Hugo | Hank Scorpio | Lyle Lanley | Gunter | Ernst | Bleeding Gums Murphy | Shelbyville Manhattan | Arnie Pye | Plopper / Spider-Pig
+
+? Name a Star Wars planet
+plankton: Tatooine | Hoth | Endor | Naboo | Coruscant
+schooler: Alderaan | Dagobah | Bespin | Mustafar | Kashyyyk | Kamino | Jakku | Geonosis | Yavin / Yavin 4 | Scarif | Mandalore
+rare: Exegol | Lothal | Utapau | Felucia | Mygeeto | Crait | Ahch-To | Starkiller Base | Takodana | Jedha | Dathomir | Ryloth | Corellia | Cantonica / Canto Bight | Kessel | Nevarro | Ilum | Mon Cala / Mon Calamari
+deepcut: Ord Mantell | Malachor | Mortis | Sullust | Rodia | Christophsis | Atollon | Kijimi | Pasaana | Ajan Kloss | Morak | Ferrix | Aldhani | Narkina 5 / Narkina | Vardos | Peridea | Tython | Dantooine | Mimban | Vandor | Lah'mu | Eadu | Batuu
+krillion: Bracca | Zeffo | Bogano | Koboh | Jedha | Nal Hutta | Taris | Malastare | Ansion | Cato Neimoidia | Toydaria | Umbara | Bestine
+
+? Name a Harry Potter spell
+plankton: Expelliarmus | Avada Kedavra | Wingardium Leviosa | Expecto Patronum | Lumos
+schooler: Accio | Alohomora | Crucio | Imperio | Stupefy | Obliviate | Riddikulus | Sectumsempra | Petrificus Totalus | Nox
+rare: Reparo | Incendio | Aguamenti | Confundo | Protego | Reducto | Diffindo | Episkey | Levicorpus | Liberacorpus | Morsmordre | Muffliato | Finite Incantatem / Finite | Engorgio | Reducio | Silencio | Sonorus | Quietus | Rictusempra | Tarantallegra | Serpensortia | Impedimenta | Lumos Maxima | Prior Incantato | Point Me | Colloportus | Scourgify
+deepcut: Anapneo | Langlock | Oppugno | Densaugeo | Furnunculus | Locomotor Mortis | Mobilicorpus | Orchideous | Rennervate | Ennervate | Specialis Revelio | Tergeo | Fidelius | Homenum Revelio | Piertotum Locomotor | Salvio Hexia | Cave Inimicum | Protego Totalum | Deletrius | Expulso | Glisseo | Descendo | Relashio | Brackium Emendo | Waddiwasi | Avis
+krillion: Ferula | Meteolojinx Recanto | Pack | Defodio | Duro | Geminio | Obscuro | Vulnera Sanentur | Anteoculatia | Mimblewimble | Dissendium | Lacarnum Inflamari | Fera Verto
+
+? Name a Hogwarts professor or staff member
+plankton: Dumbledore / Albus Dumbledore | Snape / Severus Snape | McGonagall / Minerva McGonagall | Hagrid
+schooler: Lupin / Remus Lupin | Umbridge / Dolores Umbridge | Quirrell | Lockhart / Gilderoy Lockhart | Moody / Mad-Eye Moody | Slughorn | Flitwick | Trelawney | Sprout / Professor Sprout | Filch
+rare: Madam Pomfrey / Pomfrey | Madam Hooch / Hooch | Binns / Professor Binns | Madam Pince | Grubbly-Plank | Firenze | Sinistra | Vector | Burbage / Charity Burbage | Alecto Carrow | Amycus Carrow
+deepcut: Kettleburn | Barty Crouch Jr / Barty Crouch | Galatea Merrythought | Phineas Nigellus Black / Phineas Nigellus | Armando Dippet | Ogg | Wilhelmina Grubbly-Plank
+krillion: Bathsheda Babbling | Herbert Beery | Mrs Norris | Professor Tofty | Professor Marchbanks
+
+? Name a fictional detective
+plankton: Sherlock Holmes | Hercule Poirot / Poirot | Miss Marple | Nancy Drew | Columbo
+schooler: Inspector Clouseau / Clouseau | Jessica Fletcher | Philip Marlowe | Sam Spade | Hardy Boys | Encyclopedia Brown | Inspector Gadget | Ace Ventura | Benoit Blanc | Adrian Monk / Monk | Scooby-Doo / Scooby Doo | Detective Conan / Conan Edogawa | L | Batman | Dick Tracy | Veronica Mars | Shawn Spencer | Kojak | Magnum
+rare: Jules Maigret / Maigret | Lord Peter Wimsey | Father Brown | Auguste Dupin / C. Auguste Dupin | Nero Wolfe | Ellery Queen | Kurt Wallander / Wallander | Harry Hole | Inspector Morse / Morse | Endeavour | Jane Tennison | Mike Hammer | Lisbeth Salander | Easy Rawlins | Precious Ramotswe / Mma Ramotswe | Cormoran Strike | Inspector Rebus / Rebus | Rust Cohle | Detective Pikachu | Basil of Baker Street / Basil | Eddie Valiant | Rick Deckard | Jake Peralta | Harry Bosch
+deepcut: Brother Cadfael / Cadfael | Judge Dee | Jackson Brodie | Dirk Gently | Sergeant Cuff | Inspector Bucket | Hetty Wainthropp | Albert Campion | Roderick Alleyn | Adam Dalgliesh | Kinsey Millhone | V.I. Warshawski | Lew Archer | Spenser | Travis McGee | Thomas Magnum | Lieutenant Kojak | Frank Drebin | Cole Phelps | Phoenix Wright | Professor Layton
+krillion: Hanshichi | Martin Hewitt | Max Carrados | Uncle Abner | Dr. Thorndyke | Inspector Ghote
+
+? Name a tarot card from the Major Arcana
+plankton: Death | The Fool / Fool | The Lovers / Lovers | The Tower / Tower
+schooler: The Magician / Magician | The Devil / Devil | The Sun / Sun | The Moon / Moon | The Star / Star | The World / World | Wheel of Fortune | The Hanged Man / Hanged Man | Justice | Strength | The Emperor / Emperor | The Empress / Empress | The High Priestess / High Priestess
+rare: The Chariot / Chariot | The Hermit / Hermit | Temperance | Judgement / Judgment
+deepcut: The Hierophant / Hierophant / The Pope
+krillion: The Papess / Popess
+
+? Name a chess opening
+plankton: Sicilian / Sicilian Defense | Queen's Gambit | Ruy Lopez / Spanish | King's Gambit | Italian / Italian Game / Giuoco Piano
+schooler: French / French Defense | Caro-Kann | London / London System | King's Indian | English / English Opening | Scandinavian | Fried Liver | Scholar's Mate | Bongcloud | Evans Gambit | Dutch
+rare: Nimzo-Indian | Grunfeld / Grünfeld | Slav | Catalan | Scotch | Vienna | Pirc | Alekhine | Petrov / Petroff / Russian Defense | Philidor | Benoni | Benko | Queen's Indian | Two Knights | Four Knights | Smith-Morra | Danish Gambit | Modern | Reti / Réti | Colle | Trompowsky | Budapest | Englund
+deepcut: Bird's / Bird | Grob | Sokolsky / Polish | Latvian Gambit | Elephant Gambit | Stafford Gambit | Ponziani | Albin Countergambit | Owen's Defense | Nimzowitsch | Larsen | Torre | Halloween Gambit | Jerome Gambit | Fishing Pole | Hippopotamus / Hippo | Stonewall | Bogo-Indian | Old Indian | Tarrasch | Chigorin | Marshall Attack | Berlin
+krillion: Orangutan | Durkin / Sodium Attack | Amar / Paris Opening | Barnes | Clemenz | Saragossa | Ware | Mieses | Van 't Kruijs | Kadas | Borg | St. George
+
+? Name a board game
+plankton: Monopoly | Chess | Scrabble | Checkers / Draughts | Clue / Cluedo | Candy Land
+schooler: Risk | Settlers of Catan / Catan | Sorry! / Sorry | Battleship | Trivial Pursuit | Connect Four / Connect 4 | Backgammon | Go | Life / The Game of Life | Operation | Guess Who / Guess Who? | Chutes and Ladders / Snakes and Ladders | Mouse Trap | Stratego | Pictionary | Ticket to Ride | Pandemic | Mancala | Othello / Reversi | Parcheesi / Ludo | Trouble | Yahtzee
+rare: Carcassonne | Codenames | Dominion | Azul | Wingspan | Splendor | 7 Wonders | Terraforming Mars | Gloomhaven | Twilight Imperium | Diplomacy | Axis and Allies | Scattergories | Taboo | Boggle | Balderdash | Cranium | Hungry Hungry Hippos | Kerplunk | Jenga | Dixit | Agricola | Puerto Rico | Small World | King of Tokyo | Blokus | Qwirkle | Mastermind | Rummikub | Hive | Chinese Checkers | Shogi | Xiangqi
+deepcut: Brass / Brass Birmingham | Root | Spirit Island | Scythe | Arkham Horror | Eldritch Horror | Power Grid | El Grande | Tigris and Euphrates | Through the Ages | Le Havre | Caylus | Twilight Struggle | Cosmic Encounter | Acquire | Hanabi | Cascadia | Everdell | Viticulture | Mysterium | Betrayal at House on the Hill | Senet | Hnefatafl | Nine Men's Morris
+krillion: Royal Game of Ur / Ur | Mehen | Patolli | Pachisi | Fanorona | Bao | Yut | Hounds and Jackals | Kriegsspiel | Tafl | Alquerque
+
+? Name a playing card game
+plankton: Poker | Blackjack | Solitaire | Go Fish | War | Uno
+schooler: Rummy / Gin Rummy | Bridge | Hearts | Spades | Crazy Eights | Old Maid | Speed | Spit | Slapjack | Euchre | Cribbage | Baccarat | Texas Hold'em | Egyptian Ratscrew | President / Asshole | Bullshit / Cheat / I Doubt It | Snap | Canasta | Pinochle | Spider Solitaire | FreeCell | Kings in the Corner
+rare: Whist | Bezique | Piquet | Skat | Durak | Briscola | Scopa | Tichu | Mao | Spoons | Nertz | Pitch | Oh Hell | Bourré | Sheepshead | Klaverjas | Belote | Jass | Hand and Foot | Pai Gow | Three Card Poker | Faro | Concentration / Memory | Beggar My Neighbour
+deepcut: Ombre | Primero | Écarté / Ecarte | Loo | Brag | Cassino | Sixty-Six | Tarot / French Tarot | Doppelkopf | Schafkopf | Mus | Truco | Tute | Big Two | Daifugo | Hanafuda | Rook | Spite and Malice | Golf | Pyramid | Klondike | Pishe Pasha | Royal Casino
+krillion: Basset | Gleek | Pope Joan | Quadrille | Tarocchini | Bouillotte | Put | Commerce | Brusquembille | Karnöffel
+
+? Name a Nintendo console
+plankton: Wii | Switch / Nintendo Switch | Game Boy / Gameboy | Nintendo 64 / N64 | DS / Nintendo DS
+schooler: NES / Nintendo Entertainment System | Super Nintendo / SNES | GameCube | Wii U | 3DS / Nintendo 3DS | Game Boy Color | Game Boy Advance / GBA | Switch 2 / Nintendo Switch 2 | Switch Lite
+rare: Virtual Boy | DSi | 2DS | New 3DS | Famicom | Super Famicom | Game Boy Advance SP / GBA SP | Game Boy Micro | Game Boy Pocket | Switch OLED | Game & Watch | Game Boy Light | 3DS XL | DS Lite
+deepcut: Color TV-Game | 64DD | Famicom Disk System | Satellaview | Pokémon Mini / Pokemon mini | Nintendo Labo | New 2DS XL | Wii Mini | Triforce | iQue Player
+krillion: Ultra Hand | Love Tester | Beam Gun | Ultra Machine | Ultra Scope | Ten Billion Barrel | Super Game Boy | Nintendo Playstation
+
+? Name a Kardashian or Jenner
+plankton: Kim | Khloé / Khloe | Kourtney | Kylie | Kendall | Kris
+schooler: Rob | Caitlyn / Bruce | North | Stormi
+rare: Saint | Chicago | Psalm | Mason | Penelope | Reign | True | Dream | Aire | Robert Kardashian / Robert
+deepcut: Brody | Brandon | Burt | Casey | Cassandra

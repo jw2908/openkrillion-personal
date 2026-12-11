@@ -1,0 +1,90 @@
+? Name a pasta shape
+plankton: Spaghetti | Penne | Macaroni | Lasagna / Lasagne | Fettuccine
+schooler: Farfalle / Bow tie / Bowtie | Rigatoni | Fusilli | Linguine | Ravioli | Tortellini | Rotini | Ziti | Orzo | Shells / Conchiglie | Angel hair / Capellini | Gnocchi | Ditalini | Elbow
+rare: Orecchiette | Pappardelle | Tagliatelle | Bucatini | Cavatappi | Vermicelli | Radiatori | Gemelli | Campanelle | Cannelloni | Manicotti | Paccheri | Stelline | Alphabet / Alphabet pasta | Wagon wheels / Ruote | Acini di pepe | Mafalde / Mafaldine
+deepcut: Casarecce | Strozzapreti | Trofie | Pici | Busiate | Lumache | Anelli | Fregola | Corzetti | Cappelletti | Agnolotti | Tortelloni | Garganelli | Malloreddus | Scialatielli | Creste di gallo | Cavatelli | Calamarata | Tripoline | Bigoli | Mezzelune | Sacchetti | Tortiglioni | Mezze maniche | Fideo / Fideos
+krillion: Su filindeu | Lorighittas | Cencioni | Lanterne | Gigli | Fiori | Spaccatelle | Torchio | Cascatelli | Sagnarelli | Cappellacci dei briganti
+
+? Name a cheese from France
+plankton: Brie | Camembert | Roquefort
+schooler: Comte / Comté | Reblochon | Munster | Raclette | Boursin | Chevre / Chèvre | Port Salut | Emmental | Gruyère / Gruyere | Bleu d'Auvergne
+rare: Époisses / Epoisses | Morbier | Tomme de Savoie / Tomme | Beaufort | Cantal | Saint-Nectaire / St Nectaire | Fourme d'Ambert | Pont-l'Évêque / Pont l'Eveque | Mimolette | Brillat-Savarin | Saint-Agur | Mont d'Or / Vacherin Mont d'Or | Neufchâtel / Neufchatel | Coulommiers | Saint-Marcellin
+deepcut: Livarot | Chaource | Valençay / Valencay | Crottin de Chavignol / Crottin | Sainte-Maure de Touraine | Ossau-Iraty | Langres | Maroilles | Banon | Salers | Laguiole | Abondance | Selles-sur-Cher | Pouligny-Saint-Pierre | Bleu des Causses | Explorateur | Rocamadour | Pélardon / Pelardon | Picodon | Bleu de Gex | Tomme de Brebis | Petit Basque
+krillion: Boulette d'Avesnes | Vieux-Boulogne | Gaperon | Pérail / Perail | Brocciu | Mothais-sur-feuille | Rigotte de Condrieu | Chaumes | Trou du Cru | Soumaintrain
+
+? Name a gin cocktail
+plankton: Martini / Gin martini | Gin and tonic / G&T | Negroni
+schooler: Tom Collins | Gimlet | French 75 | Gin fizz | Long Island Iced Tea | Singapore Sling | Bee's Knees | Gibson | Vesper | Aviation | Gin Rickey
+rare: Last Word | Corpse Reviver / Corpse Reviver No. 2 | Ramos Gin Fizz | Bramble | Clover Club | Southside | Martinez | White Lady | Pink Gin | Bronx | Monkey Gland | Pink Lady | Gin Sour | Gin Basil Smash | Red Snapper | Sloe Gin Fizz | Hanky Panky | Breakfast Martini
+deepcut: Pegu Club | Satan's Whiskers | Army and Navy | Alaska | Bijou | Jasmine | Tuxedo | Saturn | Floradora | Gin Daisy | Twentieth Century | Bees Knees | Fitzgerald | Bloodhound | Casino | Leap Year | Charlie Chaplin | Earl Grey MarTEAni | Eastside | Gin Gin Mule
+krillion: Hanky Panky | Obituary | Delilah | Barbary Coast | Holland House | Biffy | Hotel Wallick | Turf | Marguerite | Bermuda Rose
+
+? Name a type of bread
+plankton: White | Wheat / Whole wheat | Sourdough | Rye | Bagel | Baguette
+schooler: Ciabatta | Brioche | Focaccia | Pita / Pitta | Naan | Challah | Pumpernickel | Croissant | Cornbread | Multigrain | Banana bread | Tortilla | English muffin | Soda bread | Garlic bread | Flatbread | Rolls / Dinner roll
+rare: Rye | Matzo / Matzah | Roti | Chapati | Paratha | Injera | Lavash | Pretzel | Pan dulce | Bao / Bun | Hokkaido milk bread / Milk bread | Shokupan | Fougasse | Panettone | Stollen | Babka | Zopf | Brown bread | Arepa | Pandesal / Pan de sal | Bolillo | Concha | Monkey bread | Potato bread | Pain de mie | Cottage loaf | Bloomer | Spelt
+deepcut: Lefse | Bammy | Kulcha | Bhatura | Puri | Appam | Dosa | Pan de muerto | Pão de queijo / Pao de queijo | Simit | Khachapuri | Pogača | Borodinsky | Vollkornbrot | Knäckebröd / Knackebrod | Barmbrack | Farl | Stottie cake | Bara brith | Cholermus | Taftoon | Sangak | Barbari | Ka'ak | Pane carasau | Piadina | Crumpet | Pikelet | Damper
+krillion: Kissra | Malooga | Ksra | Tunnbröd / Tunnbrod | Rewena | Fry bread | Bánh mì / Banh mi | Chorek | Kalach | Lángos / Langos
+
+? Name a spice or dried herb
+plankton: Pepper / Black pepper | Salt | Cinnamon | Oregano | Basil | Paprika
+schooler: Cumin | Nutmeg | Ginger | Turmeric | Garlic powder | Chili powder | Thyme | Rosemary | Bay leaf / Bay leaves | Cloves | Cayenne | Parsley | Sage | Dill | Allspice | Curry powder | Onion powder | Vanilla | Red pepper flakes / Chili flakes
+rare: Cardamom | Coriander | Fennel / Fennel seed | Saffron | Star anise | Mustard seed | Marjoram | Tarragon | Anise | Sumac | Smoked paprika | Mace | Caraway | Fenugreek | Celery seed | Juniper / Juniper berries | Garam masala | Za'atar | Chinese five spice / Five spice | Herbes de Provence | Old Bay | Chives | Poppy seed | Sesame
+deepcut: Asafoetida / Hing | Grains of paradise | Nigella / Kalonji | Ajwain / Carom | Amchur / Mango powder | Long pepper | Sichuan pepper / Szechuan pepper | Annatto / Achiote | Galangal | Mahlab | Epazote | Savory | Lovage | Kaffir lime leaf | Pink peppercorn | Urfa biber | Aleppo pepper | Baharat | Ras el hanout | Berbere | Shichimi | Dukkah | Long pepper
+krillion: Grains of Selim | Cubeb | Mastic | Black lime / Loomi | Kokum | Anardana | Sansho | Hoja santa | Wattleseed | Mountain pepper / Tasmanian pepper | Kencur
+
+? Name a type of sushi or sushi roll
+plankton: California roll | Spicy tuna roll | Salmon / Salmon nigiri | Tuna
+schooler: Nigiri | Sashimi | Maki | Temaki / Hand roll | Philadelphia roll / Philly roll | Rainbow roll | Dragon roll | Eel / Unagi | Shrimp tempura roll | Cucumber roll / Kappa maki | Avocado roll | Yellowtail / Hamachi | Spider roll
+rare: Uramaki | Inari | Gunkan | Chirashi | Tamago | Ikura | Uni | Ebi | Toro / Otoro / Chutoro | Saba | Tekka maki | Futomaki | Hosomaki | Caterpillar roll | Volcano roll | Alaska roll | Boston roll | Negitoro | Unagi roll | Salmon skin roll | Ika / Squid | Tako / Octopus
+deepcut: Oshizushi / Oshi sushi | Narezushi | Temari | Kakinoha | Inarizushi | Hokkigai | Anago | Kohada | Aji | Hotate | Tobiko | Masago | Shime saba | Engawa | Ankimo | Kanpyo maki | Natto maki | Oshinko | Umeshiso | Sabazushi | Futomaki
+krillion: Funazushi | Kazari / Decorative sushi | Battera | Mehari-zushi | Shiromi | Shirako | Kinmedai | Nodoguro | Ika somen | Kaisendon
+
+? Name a dumpling from anywhere in the world
+plankton: Gyoza / Potsticker | Pierogi | Ravioli | Wonton | Dim sum
+schooler: Xiao long bao / Soup dumpling | Dumpling | Momo | Mandu | Jiaozi | Har gow | Shumai / Siu mai | Gnocchi | Matzo ball | Empanada | Samosa | Bao | Tortellini | Pelmeni | Spaetzle / Spätzle
+rare: Khinkali | Manti | Vareniki | Knödel / Knoedel | Kreplach | Gulab jamun | Modak | Har gao | Char siu bao | Tangyuan | Dango | Mochi | Chicken and dumplings | Fufu | Banku | Kenkey | Halušky | Kopytka | Ravioli
+deepcut: Bryndzové halušky | Germknödel | Kroppkaka | Palt | Klöße | Maultaschen | Pyzy | Uszka | Kenkey | Ba-wan | Banh bot loc | Banh it | Kuih | Kozhukattai | Pitha | Buuz | Khuushuur | Chuchvara | Tortelli | Culurgiones | Canederli | Kopytka
+krillion: Kalduny | Joshpara | Pyanse | Pierożki | Bolinho | Dushbara | Chuchvara | Pozi | Coxinha | Apple dumpling
+
+? Name a type of apple
+plankton: Granny Smith | Gala | Fuji | Honeycrisp | Red Delicious
+schooler: Golden Delicious | Pink Lady | McIntosh | Braeburn | Jazz | Cosmic Crisp | Envy | Ambrosia | Empire | Jonagold | Cortland
+rare: Macoun | Jonathan | Rome / Rome Beauty | Winesap | Northern Spy | Cox's Orange Pippin / Cox | Bramley | Crispin / Mutsu | SweeTango | Opal | Pinata | Rubinette | Snapdragon | Zestar | Paula Red | Gravenstein | Ginger Gold | Liberty | Arkansas Black | Baldwin | Idared | Stayman | Evercrisp
+deepcut: Esopus Spitzenburg | Roxbury Russet | Ashmead's Kernel | Calville Blanc | Black Twig | Newtown Pippin | Egremont Russet | Discovery | Worcester Pearmain | Blenheim Orange | Lady Alice | Belle de Boskoop | Pazazz | Kanzi | Rave | Cripps Pink | Sundowner | Smitten | Arctic | Lodi | Yellow Transparent | Wolf River | Sops of Wine
+krillion: Court Pendu Plat | Pitmaston Pineapple | Knobbed Russet | Hidden Rose | Redlove | Api Étoilé | Golden Russet | Hewes Crab | Harrison Cider | Ribston Pippin
+
+? Name a type of potato or potato dish
+plankton: French fries / Fries | Mashed potatoes / Mashed | Baked potato | Hash browns | Potato chips / Chips / Crisps
+schooler: Tater tots | Scalloped potatoes | Potato salad | Home fries | Potato skins | Wedges | Curly fries | Waffle fries | Au gratin | Roast potatoes | Twice-baked potatoes | Loaded baked potato | Latkes | Gnocchi | Poutine | Shepherd's pie | Sweet potato fries
+rare: Hasselback | Duchess potatoes | Rösti / Rosti | Pommes Anna | Patatas bravas | Colcannon | Champ | Bubble and squeak | Tortilla española / Spanish omelette | Aloo gobi | Pierogi | Knish | Vichyssoise | Dauphinoise / Gratin dauphinois | Potato pancakes | Hash | Jacket potato | Smashed potatoes | Fondant potatoes | Lyonnaise potatoes | Croquettes | Aligot
+deepcut: Pommes soufflées | Pommes Pont-Neuf | Tartiflette | Stamppot | Kugel | Boxty | Rumbledethumps | Papas arrugadas | Causa | Papa a la huancaína | Llapingachos | Salchipapas | Kartoffelpuffer | Cepelinai | Draniki | Bonda | Aloo tikki | Batata vada | Papas chorreadas | Clapshot | Stovies
+krillion: Chuño | Pommes Darphin | Pommes Byron | Pommes Macaire | Truffade | Hutspot | Kroppkakor | Papas a lo pobre | Pyttipanna | Tartoufle
+
+? Name a type of mushroom
+plankton: Button / White button | Portobello | Shiitake | Morel
+schooler: Oyster | Cremini / Crimini | Chanterelle | Enoki | Truffle | Porcini | Maitake / Hen of the woods | Lion's mane | Death cap | Fly agaric / Amanita
+rare: King oyster / King trumpet | Shimeji | Wood ear | Black trumpet | Chicken of the woods | Puffball | Hedgehog | Matsutake | Reishi | Chaga | Cordyceps | Turkey tail | Destroying angel | Psilocybin / Magic mushroom | Shaggy mane / Inky cap | Lobster mushroom
+deepcut: Honey fungus | Blewit | Cauliflower mushroom | Bear's head | Jelly ear | Witch's butter | Earthstar | Stinkhorn | Corticarius / Webcap | Saffron milk cap | Candy cap | Velvet foot | Bolete | Slippery jack | Cep | Parasol | Fairy ring | Morel / False morel | Ghost fungus | Bleeding tooth
+krillion: Devil's fingers / Octopus stinkhorn | Veiled lady | Amethyst deceiver | Scarlet elf cup | Dead man's fingers | Indigo milk cap | Pink oyster | Bioluminescent fungus | Collared earthstar | Basket stinkhorn
+
+? Name a breakfast cereal
+plankton: Cheerios | Frosted Flakes | Froot Loops / Fruit Loops | Lucky Charms | Cinnamon Toast Crunch | Corn Flakes
+schooler: Rice Krispies | Cap'n Crunch | Honey Nut Cheerios | Raisin Bran | Special K | Cocoa Puffs | Trix | Apple Jacks | Fruity Pebbles | Cocoa Pebbles | Frosted Mini-Wheats / Mini Wheats | Honey Bunches of Oats | Golden Grahams | Reese's Puffs | Kix | Life | Chex | Corn Pops | Honey Smacks | Wheaties | Count Chocula | Cocoa Krispies | Shredded Wheat
+rare: Grape-Nuts | Crunch Berries | Honeycomb | Cookie Crisp | French Toast Crunch | Franken Berry | Boo Berry | Krave | Weetabix | Alpha-Bits | Oreo O's | Waffle Crisp | Smorz | Kashi Go | Product 19 | Total | Fiber One | Basic 4 | Cracklin' Oat Bran | Muesli | Granola | Crispix | Cheerios Protein | Puffins | Mueslix
+deepcut: Quisp | Mr. T Cereal | OKs | Freakies | Sir Grapefellow | Fruit Brute | Yummy Mummy | Pac-Man Cereal | Donkey Kong Crunch | Nintendo Cereal System | Ice Cream Cones | Urkel-Os | Hidden Treasures | Oatmeal Crisp | Rice Chex | Sugar Bear | Super Sugar Crisp | Fruity Yummy Mummy | Breakfast with Barbie | Batman cereal | Smurf-Berry Crunch
+krillion: Banana Frosted Flakes | Ice Cream Cones | Cröonchy Stars | Kream Krunch | Wackies | Punch Crunch | Mr. Wonderfull's Surprize | Jeepers! | Morning Funnies | Pink Panther Flakes
+
+? Name a soda brand
+plankton: Coca-Cola / Coke | Pepsi | Sprite | Dr Pepper / Dr. Pepper | Mountain Dew
+schooler: Fanta | 7 Up / 7Up | Root beer / A&W | Canada Dry | Barq's | Mug | Sunkist | Crush | Fresca | Ginger ale | Diet Coke | Coke Zero | Pepsi Max | Schweppes | Sierra Mist / Starry | Mello Yello | Big Red | Squirt | Jarritos | Olipop | Poppi
+rare: Irn-Bru / Irn Bru | Inca Kola | Faygo | Cheerwine | Vernors | RC Cola / Royal Crown | Shasta | Moxie | Dad's | IBC | Stewart's | Surge | Crystal Pepsi | Tab | Sun Drop | Ale-8-One | Mexican Coke | Topo Chico | Ramune | Kinnie | Lift | Tango | Lilt | Vimto | Orangina | Guaraná Antarctica / Guarana | Thums Up | Limca | Mirinda | Chinotto | Appletiser
+deepcut: Polar | Big Shot | Moxie | Cott | Blue Sky | Zevia | Reed's | Bundaberg | Kickapoo Joy Juice | Tahitian Treat | Cel-Ray | Dr. Brown's | Frostie | Bubble Up | Grapico | Cactus Cooler | Green River | Ski | Double Cola | Lemon Lime | Afri-Cola | Fritz-Kola | Club-Mate | Mezzo Mix | Almdudler | Spezi
+krillion: Kofola | Cockta | Pipo | Pasito | Malta | Tropical Fantasy | Polar Ginger Ale | Chubby | Ting | Solo | Kola Champagne | Postobón
+
+? Name an ice cream flavor
+plankton: Vanilla | Chocolate | Strawberry | Cookies and cream | Mint chocolate chip / Mint chip
+schooler: Rocky road | Cookie dough | Butter pecan | Neapolitan | Pistachio | Coffee | Salted caramel / Caramel | Moose tracks | Rainbow sherbet / Sherbet | Birthday cake / Cake batter | Black raspberry | Coconut | Peanut butter | Chocolate chip | Banana | Cherry Garcia | Mango
+rare: Rum raisin | Tutti frutti | Spumoni | French vanilla | Peach | Butterscotch | Dulce de leche | Green tea / Matcha | Black sesame | Ube | Lavender | Honey | Maple walnut | Superman | Blue moon | Coffee toffee | Pralines and cream | Cotton candy | Bubblegum | Lemon | Raspberry ripple | Stracciatella | Hokey pokey | Cherry | Eggnog | Pumpkin
+deepcut: Grape-Nut | Tiger tail | Teaberry | Malted milk | Burnt sugar | Olive oil | Goat cheese | Earl Grey | Black licorice | Brown bread | Rose | Saffron / Kulfi | Durian | Taro | Red bean | Corn | Avocado | Sweet potato | Fig | Pawpaw | Sweet cream | Cereal milk
+krillion: Garlic | Squid ink | Ghost pepper | Bacon | Blue cheese | Lobster | Horseradish | Ketchup | Pickle | Foie gras | Wasabi
