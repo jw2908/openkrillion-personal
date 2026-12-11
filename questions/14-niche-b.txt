@@ -1,0 +1,104 @@
+? Name a type of pastry
+plankton: Croissant | Donut / Doughnut | Danish | Eclair | Cinnamon roll
+schooler: Baklava | Strudel | Cannoli | Turnover | Puff pastry | Profiterole / Cream puff | Macaron | Churro | Bear claw | Scone | Pop-Tart | Pain au chocolat | Napoleon / Mille-feuille | Kolache | Empanada | Beignet | Galette | Tart
+rare: Kouign-amann | Sfogliatella | Pastel de nata / Pastéis de nata / Portuguese egg tart | Palmier / Elephant ear | Rugelach | Hamantaschen | Paris-Brest | Religieuse | Chausson aux pommes | Pain aux raisins | Kanelbulle | Kringle | Rugelach | Bougatsa | Börek | Jalebi | Croquembouche | Gâteau Basque | Bakewell tart | Eccles cake | Banbury cake | Chelsea bun | Cronut
+deepcut: Kremšnita | Pastizzi | Spanakopita | Galaktoboureko | Kataifi | Knafeh | Ma'amoul | Qatayef | Sfenj | Zeppole | Bombolone | Pasticciotto | Cornetto | Lardy cake | Ensaïmada | Quesito | Pastelito | Guava pastry / Pastelito de guayaba | Ox-tongue pastry | Wife cake | Egg tart (dan tat) | Pineapple bun | Mooncake | Wienerbrød | Spandauer | Franzbrötchen | Bienenstich | Schnecke | Krapfen
+krillion: Pithivier | Jésuite | Conversation | Puits d'amour | Sacristain | Pastel de Belém | Kürtőskalács | Trdelník | Rigó Jancsi | Šampita
+
+? Name something you can find at a beach
+plankton: Sand | Shells / Seashells | Umbrella / Beach umbrella | Towel | Sunscreen | Waves | Lifeguard
+schooler: Sandcastle | Seagull | Crab | Bucket and spade / Bucket / Shovel | Boardwalk | Surfboard | Volleyball / Beach volleyball | Starfish | Jellyfish | Seaweed | Driftwood | Pier | Lighthouse | Beach chair | Cooler | Flip-flops | Swimsuit | Frisbee | Kite | Ice cream truck | Tide pool | Sea glass
+rare: Sand dollar | Horseshoe crab | Sandpiper | Pelican | Dune / Sand dunes | Sea oats | Metal detector | Lifeguard tower | Jet ski | Boogie board | Snorkel | Hermit crab | Clam | Sea urchin | Kelp | Sea foam | Riptide sign | Outdoor shower | Tide line | Wrack line | Beach glass | Fishing pole | Bonfire / Fire pit | Cabana | Tiki bar | Sand flea | Mole crab | Coquina
+deepcut: Mermaid's purse | Sea bean | Whelk egg case | Portuguese man o' war | By-the-wind sailor / Velella | Sargassum | Plover | Oystercatcher | Turnstone | Ghost crab | Sea pickle / Pyrosome | Moon snail | Ambergris | Messages in bottles / Message in a bottle | Fulgurite | Lugworm cast | Groyne | Breakwater | Jetty | Bathing machine | Beach hut | Punch and Judy | Donkey rides | Saltwater taffy | Funnel cake
+
+? Name something people are afraid of
+plankton: Spiders | Snakes | Heights | Clowns | Death | The dark / Dark | Public speaking
+schooler: Needles | Flying | Sharks | Ghosts | Dogs | Small spaces / Enclosed spaces | Crowds | Water / Drowning | Failure | Rejection | Being alone / Loneliness | Thunder / Storms | Germs | Bees | Dentist | Blood | Doctors | Commitment | Change | Deep water | Ocean | Mice / Rats | Cockroaches | Darkness | Monsters | Fire
+rare: Holes / Trypophobia | Bridges | Elevators | Tunnels | Driving | Vomiting | Birds | Moths | Butterflies | Frogs | Cats | Horses | Dolls | Masks | Mirrors | Phones / Phone calls | Being watched | Missing out / FOMO | The number 13 / Friday the 13th | Cotton balls | Buttons | Balloons | Mannequins | Puppets | Feet | Long words | Peanut butter sticking | Thalassophobia | Outer space | Large objects | Hospitals | Clocks | Silence | Open spaces
+deepcut: Belly buttons | Beards | Flowers | Trees | Rain | The moon | Knees | Chins | Hair | Colors / Yellow | Cheese | Chickens | Ducks watching you | Being tickled | Sleep | Dreams | Love | Marriage | Work | Money | Mold | Rust | Gravity | Vegetables | Mushrooms | Teeth | Smiles | Laughter | Music | Ventriloquist dummies | Garden gnomes | Teddy bears | Wind | Clouds
+
+? Name a profession that wears a uniform
+plankton: Police officer / Cop | Firefighter | Nurse | Doctor | Soldier | Pilot
+schooler: Flight attendant | Mail carrier / Postman / Mailman | Chef / Cook | Waiter / Waitress | Security guard | Paramedic / EMT | Sailor | Judge (robe) / Judge | Nun | Priest | Referee / Umpire | Janitor | Mechanic | Construction worker | Scientist (lab coat) | Dentist | Surgeon | Athlete | Cheerleader | Crossing guard | Bus driver | Train conductor | Zookeeper | Park ranger | Lifeguard | Delivery driver / UPS driver | Cashier | Barista
+rare: Astronaut | Jockey | Beekeeper | Butler | Maid | Bellhop | Doorman | Valet | Chauffeur | Concierge | Bartender | Usher | Ticket collector | Prison guard / Correctional officer | Coast guard | Marine | Fishmonger | Butcher | Baker | Hazmat worker | Welder | Lineman | Surgeon | Pharmacist | Barber | Hairdresser | Train engineer | Mountie | Beefeater / Yeoman Warder | Swiss Guard | Queen's Guard / King's Guard | Gondolier | Sumo referee / Gyoji
+deepcut: Bobby | Gendarme | Carabiniere | Evzone | Gurkha | Lollipop lady | Toastmaster | Town crier | Sheriff | Marshal | Bailiff | Croupier | Dealer | Plague doctor | Chimney sweep | Milkman | Paperboy | Coal miner | Rodeo clown | Mascot | Ringmaster | Ski patrol | Smokejumper | Hotshot | Bomb disposal | Diver | Submariner | Navy SEAL
+
+? Name an animal that starts with the letter Q
+plankton: Quail | Quokka
+schooler: Queen bee / Queen | Quetzal | Quoll | Quagga
+rare: Queensland lungfish | Quahog | Queen angelfish | Queen snake | Quelea / Red-billed quelea | Queen triggerfish | Quarter horse | Queen conch | Quillback
+deepcut: Quaker parrot / Quaker | Quetzalcoatlus | Queen Alexandra's birdwing | Quinkana | Quokka | Queleas | Quagga mussel
+krillion: Qinling panda | Quoya | Quahaug
+
+? Name an animal that starts with the letter X
+plankton: X-ray fish / X-ray tetra | Xerus
+schooler: Xenops | Xoloitzcuintli / Xolo
+rare: Xantus's hummingbird | Xantus's murrelet | Xenopus / African clawed frog
+deepcut: Xenoceratops | Xiphias / Swordfish | Xenosaurus | Xenotarsosaurus
+krillion: Xiaotingia | Xixiasaurus | Xuanhanosaurus | Xianglong | Xenophrys
+
+? Name a type of salad
+plankton: Caesar | Garden | Greek | Cobb | Potato salad
+schooler: Chef salad | Waldorf | Pasta salad | Fruit salad | Caprese | Coleslaw | Taco salad | Egg salad | Tuna salad | Chicken salad | Nicoise / Niçoise | Wedge | Spinach salad | Kale salad | House salad | Macaroni salad | Seven-layer salad | Ambrosia | Jell-O salad
+rare: Tabbouleh | Fattoush | Panzanella | Larb / Laab | Som tam / Papaya salad | Gado-gado | Kachumber | Shirazi | Horiatiki | Insalata mista | Salade lyonnaise | Olivier salad / Russian salad | Shopska | Watergate salad | Snickers salad | Three-bean salad | Broccoli salad | Cucumber salad | Seaweed salad | Kani salad | Glass noodle salad | Pico de gallo | Ensalada rusa | Herring under a fur coat / Shuba | Vinegret / Vinaigrette salad
+deepcut: Rojak | Urap | Karedok | Yam woon sen | Laap | Lahpet thoke / Tea leaf salad | Kosambari | Mechouia | Çoban salatası / Shepherd's salad | Piyaz | Ezme | Salata baladi | Lobio | Pkhali | Mimosa salad | Ensalada de nopales | Crab Louie | Green Goddess | Kale Caesar | Michigan salad | Pea salad | Frog eye salad | Glorified rice | Pretzel salad | Cookie salad
+krillion: Salpicón | Pipirrana | Esqueixada | Xató | Escalivada | Remojón | Kachumbari | Gỏi gà | Gỏi ngó sen | Salade cauchoise | Salade landaise
+
+? Name a bone in the human leg or foot
+plankton: Femur | Kneecap / Patella | Tibia / Shin bone | Fibula
+schooler: Heel bone / Calcaneus | Metatarsals | Phalanges / Toe bones | Ankle bone / Talus | Tarsals
+rare: Navicular | Cuboid | Cuneiform / Medial cuneiform / Intermediate cuneiform / Lateral cuneiform | Sesamoid
+deepcut: Fabella | Os trigonum | Accessory navicular | Os peroneum
+
+? Name a word that sounds the same as another word (homophone)
+plankton: Their / There / They're | To / Too / Two | Your / You're | Bear / Bare | Flower / Flour
+schooler: Hear / Here | Know / No | Write / Right / Rite | See / Sea | Eye / I | Night / Knight | Meet / Meat | Sun / Son | Ate / Eight | Blue / Blew | Mail / Male | Pair / Pear / Pare | Weak / Week | Hole / Whole | Peace / Piece | Break / Brake | Buy / By / Bye | Dear / Deer | Hair / Hare | Rain / Reign / Rein | Sale / Sail | Tail / Tale | Toe / Tow | Wait / Weight | Which / Witch | Wood / Would | New / Knew | One / Won | Plane / Plain | Steal / Steel
+rare: Aisle / Isle / I'll | Bored / Board | Cereal / Serial | Cell / Sell | Cent / Scent / Sent | Coarse / Course | Complement / Compliment | Council / Counsel | Dual / Duel | Ewe / You / Yew | Fair / Fare | Faze / Phase | Flea / Flee | Gorilla / Guerrilla | Grate / Great | Heal / Heel / He'll | Horse / Hoarse | Idle / Idol | Knead / Need | Leak / Leek | Mussel / Muscle | Naval / Navel | Oar / Or / Ore | Pail / Pale | Patience / Patients | Pedal / Peddle | Principal / Principle | Profit / Prophet | Root / Route | Sole / Soul | Stair / Stare | Stationary / Stationery | Suite / Sweet | Vain / Vane / Vein | Waist / Waste | Wave / Waive | Yoke / Yolk
+deepcut: Bough / Bow | Bourn / Borne | Cache / Cash | Caret / Carrot / Karat / Carat | Cede / Seed | Cite / Site / Sight | Coward / Cowered | Faint / Feint | Gilt / Guilt | Hymn / Him | Lessen / Lesson | Lie / Lye | Lumbar / Lumber | Mantel / Mantle | Marshal / Martial | Medal / Meddle / Metal / Mettle | Nay / Neigh | Pause / Paws / Pores / Pours | Pique / Peak / Peek | Plum / Plumb | Pray / Prey | Rapped / Rapt / Wrapped | Read / Reed | Ring / Wring | Rote / Wrote | Rye / Wry | Sew / So / Sow | Sheer / Shear | Sign / Sine | Taught / Taut | Tea / Tee | Their | Throne / Thrown | Tide / Tied | Vial / Vile | Wade / Weighed | Whine / Wine | Wrest / Rest | Wretch / Retch
+krillion: Air / Heir / Ere / Err / Eyre | Rite / Write / Right / Wright | Raise / Rays / Raze / Rase | Cense / Cents / Scents / Sense | Prays / Preys / Praise | Sighs / Size | Holy / Holey / Wholly | Gnu / Knew / New / Nu
+
+? Name a famous whale or dolphin (real or fictional)
+plankton: Moby Dick / Moby-Dick | Shamu | Free Willy / Willy | Flipper
+schooler: Monstro | Destiny (Finding Dory) / Destiny | Keiko | Humphrey | Tilikum | Namu | Bailey | Migaloo | Luna | Hope (the whale skeleton) / Hope | Ecco / Ecco the Dolphin | Winter (Dolphin Tale) / Winter | Darwin (seaQuest) / Darwin | Splash | The 52-hertz whale / 52 Hertz whale / Loneliest whale
+rare: Old Tom | Mocha Dick | Tahlequah | J35 | Granny / J2 | Springer / A73 | Lolita / Tokitae | Morgan | Corky | Kiska | Pelorus Jack | Opo | Fungie | Moko | Hvaldimir | Willy | Humphrey the Humpback | Sedna | Willie the Whale | Grampus | Moby Doll | Stella
+deepcut: Monstro | Wilhelmina | Bubbles | Splash | The Whale (Pinocchio) | Jonah's whale / Leviathan | Bahamut | Cetus | Aspidochelone | Fastitocalon | Leviathan
+
+? Name a word with the letters "ough" in it
+plankton: Through | Though | Thought | Tough | Rough | Cough | Enough | Dough
+schooler: Bought | Brought | Fought | Sought | Ought | Bough | Plough | Borough | Thorough | Drought | Trough | Slough | Doughnut | Throughout | Although | Nought | Wrought
+rare: Hiccough | Lough | Sough | Chough | Clough | Furlough | Breakthrough | Thoroughfare | Thoroughbred | Doughty | Toughen | Roughage | Coughing | Ploughman | Ploughshare | Afterthought | Forethought | Overwrought | Sloughing
+deepcut: Brough | Hough | Gough | Loughborough | Scarborough | Middlesbrough | Peterborough | Marlborough | Gainsborough | Slough | Houghton | Doughboy | Dough-faced | Troughing | Furloughed
+
+? Name a superhero with no superpowers
+plankton: Batman | Iron Man | Green Arrow | Hawkeye | Black Widow
+schooler: Punisher | Robin | Nightwing | Batgirl | Catwoman | Nick Fury | Kick-Ass | Rorschach | Nite Owl | Ozymandias | The Comedian | Blue Beetle (Ted Kord) / Blue Beetle | Green Hornet | Kato | Zorro | The Phantom | War Machine | Falcon | Mockingbird | Huntress | Oracle | Red Hood | The Shadow | The Spirit | Rocketeer | Hit-Girl | Bucky / Winter Soldier
+rare: Question / The Question | Vigilante | Wildcat | Mister Terrific | Sandman (Wesley Dodds) | Crimson Avenger | Batwoman | Spoiler | Red Robin | Tim Drake | Damian Wayne | Jason Todd | Cassandra Cain | Azrael | Bronze Tiger | Richard Dragon | Lady Shiva | Peacemaker | Silk Spectre | Night Thrasher | Shroud | Echo | Kate Bishop | Moon Knight
+deepcut: Mr. Terrific | Blue Beetle | Black Bat | Doc Savage | The Spider | Phantom Detective | Captain Midnight | Minute-Man | Airboy | Midnight | Night Owl (Dan Dreiberg) | Hooded Justice | Dollar Bill | Mothman | Captain Metropolis | Silhouette
+
+? Name something you might see in the night sky
+plankton: Moon | Stars | Planets | Clouds | Airplane / Plane | Shooting star / Meteor
+schooler: Satellite | Comet | Constellation | Milky Way | Northern lights / Aurora / Aurora borealis | Big Dipper | Orion's Belt / Orion | Venus | Mars | Jupiter | Saturn | ISS / International Space Station | Fireworks | Bats | Owls | Fireflies | UFO | Blood moon | Lunar eclipse | Full moon | Crescent moon
+rare: Starlink satellites / Starlink | Meteor shower | Perseids | Leonids | Geminids | Andromeda Galaxy | Pleiades / Seven Sisters | North Star / Polaris | Sirius | Betelgeuse | Vega | Zodiacal light | Noctilucent clouds | Airglow | Iridium flare | Space debris | Lanterns / Sky lanterns | Drones / Drone show | Search lights | Moon halo / Lunar halo | Moonbow / Lunar rainbow | Earthshine | Supermoon | Harvest moon | Blue moon | Mercury
+deepcut: Gegenschein | Orion Nebula | Magellanic Clouds | Omega Centauri | Beehive Cluster | Double Cluster | Albireo | Mizar and Alcor | Sombrero Galaxy | Ring Nebula | Light pillars | STEVE | Ball lightning | Sprites | Blue jets | Nacreous clouds | Fireball / Bolide | Ashen light | Paraselene / Moon dog | Comet NEOWISE / NEOWISE | Halley's Comet / Halley | Hale-Bopp
+krillion: Kordylewski clouds | Gegenschein | Zodiacal band | Kemble's Cascade | Coathanger / Brocchi's Cluster | Hind's Crimson Star | Garnet Star | Barnard's Loop | Tycho's star
+
+? Name a sea creature with "star" in its name
+plankton: Starfish | Sea star
+schooler: Brittle star | Basket star | Feather star | Sunflower sea star | Stargazer / Stargazer fish
+rare: Cushion star | Crown-of-thorns starfish / Crown-of-thorns | Bat star | Chocolate chip sea star | Star coral | Starry flounder | Starry ray | Northern star coral | Leather star
+deepcut: Blood star / Blood starfish | Sunstar | Morning sun star | Biscuit star | Pincushion star | Comet star | Ochre star | Spiny star | Star ascidian / Star sea squirt | Starry puffer | Starry moray | Starsnout
+krillion: Brisingid | Sea daisy | Starry triggerfish | Starfish-shaped tunicate
+
+? Name a pizza topping
+plankton: Pepperoni | Cheese | Mushrooms | Sausage | Onions | Olives | Pineapple
+schooler: Bacon | Ham | Green peppers / Bell peppers / Peppers | Jalapeños / Jalapenos | Spinach | Tomatoes | Anchovies | Chicken | Ground beef / Beef | Basil | Garlic | Extra cheese | Mozzarella | Meatballs | BBQ chicken | Buffalo chicken | Artichokes | Feta | Ricotta | Banana peppers | Broccoli
+rare: Prosciutto | Arugula / Rocket | Sun-dried tomatoes | Capers | Pesto | Goat cheese | Gorgonzola | Salami | Canadian bacon | Hot honey | Egg | Corn | Potato | Clams | Shrimp | Tuna | Kalamata olives | Roasted red peppers | Eggplant | Zucchini | Caramelized onions | Figs | Pear | Truffle | Burrata | Soppressata | Nduja / 'Nduja | Calabrian chili | Chorizo | Pickles | Mac and cheese | Taco toppings
+deepcut: Lardo | Speck | Bresaola | Guanciale | Mortadella | Pistachio | Squash blossoms / Zucchini flowers | Ramps | Broccoli rabe / Rapini | Escarole | Taleggio | Fontina | Stracciatella | Scamorza | Smoked mozzarella | Pecorino | Gruyère | Bolognese | Kimchi | Bulgogi | Tandoori chicken / Paneer | Paneer | Tikka | Sauerkraut | Peanut butter | Banana | Mayonnaise / Mayo | Ketchup | Squid ink | Eel | Octopus | Kangaroo | Crocodile | Emu
+krillion: Durian | Balut | Crickets | Mealworms | Haggis | Black pudding | Cheeseburger | Fries | Doner meat | Peas | Squid | Sea urchin / Uni | Natto | Kidney beans | Sweetcorn and tuna
+
+? Name a famous castle
+plankton: Neuschwanstein | Windsor Castle / Windsor | Edinburgh Castle | Cinderella Castle / Disney castle | Hogwarts
+schooler: Bran Castle / Dracula's castle | Himeji Castle / Himeji | Château de Chambord / Chambord | Mont-Saint-Michel | Balmoral | Tower of London | Prague Castle | Alhambra | Hohenzollern Castle | Castle Howard | Blarney Castle | Warwick Castle | Leeds Castle | Alnwick Castle | Stirling Castle | Eilean Donan | Caernarfon Castle | Conwy Castle | Bodiam Castle | Dover Castle | Kronborg | Malbork Castle / Malbork | Hearst Castle | Bunratty Castle | Peleș Castle / Peles
+rare: Château Frontenac | Castel Sant'Angelo | Castello Sforzesco | Castle of the Moors | Pena Palace | Alcázar of Segovia / Segovia | Burg Eltz / Eltz Castle | Lichtenstein Castle | Schwerin Castle | Wartburg | Hohensalzburg | Bled Castle | Spiš Castle | Trakai | Château de Chenonceau / Chenonceau | Carcassonne | Château Gaillard | Krak des Chevaliers | Osaka Castle | Matsumoto Castle | Kumamoto Castle | Nijō Castle | Shuri Castle | Château de Pierrefonds | Hunyad Castle / Corvin Castle | Orava Castle | Predjama Castle | Kilkenny Castle | Rock of Cashel | Cardiff Castle | Harlech Castle | Beaumaris Castle | Bamburgh Castle | Dunnottar Castle | Urquhart Castle | Glamis Castle | Craigievar Castle
+deepcut: Château de Haut-Kœnigsbourg | Château de Pierrefonds | Castillo de Coca | Castillo de Loarre | Castell de Bellver | Belvoir Castle | Crac des Chevaliers | Château de Montségur | Castello di Amorosa | Boldt Castle | Bishop's Castle | Casa Loma | Castillo San Felipe del Morro / El Morro | Castillo de San Marcos | Chapultepec Castle | Castillo de Chapultepec | Kasteel de Haar | Muiderslot | Gravensteen | Castle of Good Hope | Mehrangarh | Amber Fort | Golconda Fort | Sigiriya | Hwaseong Fortress | Rumeli Hisarı
+krillion: Moszna Castle | Castelo de Guimarães | Rocca Calascio | Castel del Monte | Hochosterwitz | Bobolice Castle | Kastelholm | Olavinlinna | Kalmar Castle | Egeskov | Frederiksborg | Gripsholm | Château de Bonaguil | Fénis Castle | Castello di Fénis | Vianden Castle | Bourscheid Castle
