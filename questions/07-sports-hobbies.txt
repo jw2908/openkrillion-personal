@@ -1,0 +1,103 @@
+? Name a knot
+plankton: Square knot / Reef knot | Bowline | Slip knot | Granny knot | Overhand
+schooler: Figure eight / Figure-eight | Clove hitch | Half hitch / Two half hitches | Sheet bend | Sheepshank | Hangman's knot / Noose | Windsor / Full Windsor | Half Windsor | Four-in-hand | Taut-line hitch | Trucker's hitch | Double knot
+rare: Prusik | Munter hitch | Alpine butterfly / Butterfly knot | Monkey's fist | Double fisherman's / Fisherman's knot | Palomar | Improved clinch / Clinch knot | Turk's head | Constrictor | Rolling hitch | Timber hitch | Cow hitch / Girth hitch / Lark's head | Cat's paw | Blood knot | Uni knot | Water knot | Bowline on a bight | Highwayman's hitch
+deepcut: Zeppelin bend | Carrick bend | Ashley stopper | Matthew Walker | Eldredge | Trinity | Pratt / Shelby | Kelvin | Albright | Surgeon's knot | Arbor knot | Snell | Klemheist | Bachmann | Autoblock | Marlinspike hitch | Icicle hitch | Buntline hitch | Anchor hitch / Fisherman's bend | Hunter's bend | Diamond knot | Wall knot | Crown knot | Heaving line knot
+krillion: Adjustable grip hitch | Farrimond friction hitch | Gnat hitch | Poldo tackle | Englishman's knot | Zeppelin | Jury mast knot | Bimini twist | Bimini
+
+? Name a yoga pose
+plankton: Downward dog / Downward-facing dog | Child's pose | Warrior / Warrior one / Warrior two | Tree pose / Tree | Cobra
+schooler: Plank | Mountain pose / Mountain | Lotus | Cat / Cat-cow / Cow | Bridge | Triangle | Corpse pose / Savasana | Upward dog / Upward-facing dog | Happy baby | Pigeon | Crow | Chair pose / Chair | Boat | Camel | Warrior three
+rare: Half moon | Eagle | Dancer | Wheel / Upward bow | Fish | Plow | Shoulder stand | Headstand | Garland / Malasana | Cobbler / Bound angle / Butterfly | Sphinx | Locust | Bow | Seated forward fold / Paschimottanasana | Lizard | Frog | Firefly | Side plank | Reverse warrior | Extended side angle | Goddess | Sun salutation / Surya Namaskar | Legs up the wall
+deepcut: Lord of the fishes / Half lord of the fishes / Ardha Matsyendrasana | Peacock | Scorpion | Compass | Eight-angle / Astavakrasana | Flying pigeon | King pigeon | Gate | Heron | Firefly / Tittibhasana | Monkey / Hanumanasana | Revolved triangle | Bird of paradise | Lion pose / Simhasana | Fallen angel | Wild thing | Tortoise | Embryo | Rabbit / Sasangasana
+krillion: Vishvamitrasana | Eka Pada Koundinyasana | Mayurasana | Bhairavasana | Kapinjalasana | Ganda Bherundasana | Yoganidrasana | Kandasana
+
+? Name a skateboarding trick
+plankton: Ollie | Kickflip | Heelflip | Grind | Manual
+schooler: Shove-it / Pop shove-it | 360 flip / Tre flip | Varial | Boardslide | 50-50 / Fifty-fifty | Nosegrind | Five-0 / 5-0 | Nollie | Fakie | Drop in | Rock to fakie | Tail slide | Nose slide | Smith grind | Feeble grind | Crooked grind / Crooks | Hardflip | Impossible | 900
+rare: Laser flip | Inward heelflip | Bigspin | Casper | Primo | Rail stand | Boneless | Bluntslide | Noseblunt | Lipslide | Salad grind | Willy grind | Overcrook | K-grind | Hippie jump | Pressure flip | Late flip | No comply | Wallride | Darkslide | Christ air | McTwist | Kickturn | Tic-tac | Pogo
+deepcut: Sex change | Gazelle flip | Ghetto bird | Dolphin flip / Forward flip | Bennihana | Benihana | Madonna | Indy | Stalefish | Method | Melon | Mute | Japan air | Judo air | Rocket air | Hospital flip | Casper flip | Daffy | Truckstand | Fingerflip | Caveman | Strawberry milkshake
+krillion: Saran wrap | Airwalk | Coconut wheelie | Anti-casper | Handstand flip | Cherry picker | Rail flip | Sigma flip
+
+? Name a sport played with a racket or paddle
+plankton: Tennis | Badminton | Ping pong / Table tennis | Pickleball | Squash
+schooler: Racquetball | Padel | Lacrosse | Platform tennis / Paddle tennis | Beach tennis | Jai alai
+rare: Real tennis / Court tennis | Rackets / Racquets | Fives | Speedminton / Crossminton | Frescobol | Matkot | Paddleball | Pelota / Basque pelota
+deepcut: Spec tennis | Soft tennis | Pádel / Padel tennis | Pitton | Jeu de paume | Racketlon | Tamburello | Hornussen
+krillion: Pelota mixteca | Pallone col bracciale | Xare | Tamburello
+
+? Name an Olympic sport that is not in the Summer Olympics, only the Winter Olympics
+plankton: Skiing | Ice hockey / Hockey | Figure skating | Snowboarding
+schooler: Curling | Bobsled / Bobsleigh | Luge | Skeleton | Speed skating | Biathlon | Ski jumping | Cross-country skiing | Alpine skiing | Freestyle skiing
+rare: Nordic combined | Short track / Short track speed skating | Ski mountaineering | Moguls | Aerials | Halfpipe | Slopestyle | Big air
+deepcut: Skijoring | Military patrol | Winter pentathlon | Speed skiing | Bandy
+krillion: Sled dog racing | Ski ballet | Skeleton toboggan
+
+? Name a sport that has been in the Olympics but was dropped
+plankton: Tug of war | Baseball | Softball | Cricket
+schooler: Polo | Lacrosse | Rugby | Golf | Karate | Croquet | Motorboating / Powerboating | Art competitions / Art
+rare: Live pigeon shooting / Pigeon shooting | Rope climbing | Jeu de paume / Real tennis | Rackets | Roque | Basque pelota / Pelota | Water motorsports | Military patrol | Club swinging | Plunge for distance | Standing high jump | Standing long jump | Tandem cycling
+deepcut: Swimming obstacle race / Obstacle swimming | Underwater swimming | Running deer shooting | Dueling pistol | 200 m swimming obstacle | Cannon shooting | Equestrian vaulting | Horse long jump | Horse high jump | Aeronautics | Alpinism | Glider | Gliding
+krillion: Kaatsen | Korfball | La canne | Longue paume | Waterskiing | Ballooning | Fishing in the Seine
+
+? Name a famous racehorse
+plankton: Secretariat | Seabiscuit | Man o' War
+schooler: American Pharoah | Seattle Slew | Affirmed | War Admiral | Citation | Justify | Phar Lap | Red Rum | Frankel | Barbaro | Smarty Jones | California Chrome | Zenyatta | Winx
+rare: Arkle | Shergar | Ruffian | Native Dancer | Kelso | Cigar | Funny Cide | Alydar | Spectacular Bid | Mine That Bird | Rich Strike | Big Brown | Rachel Alexandra | Gallant Fox | Whirlaway | Count Fleet | Assault | Omaha | Sir Barton | Northern Dancer | Sea the Stars | Nijinsky | Dancing Brave | Desert Orchid | Kauto Star | Makybe Diva | Black Caviar | Tiger Roll
+deepcut: Eclipse | Hambletonian | Kincsem | Ribot | Sea-Bird | Mill Reef | Brigadier Gerard | Dahlia | Allez France | Golden Miller | Best Mate | Denman | Istabraq | Dawn Run | Flightline | Arrogate | Gun Runner | Enable | Galileo | Sadler's Wells | Sunday Silence | Easy Goer | Forego | John Henry | Personal Ensign | Lexington | Hindoo
+krillion: Highflyer | Gimcrack | Flying Childers | Diomed | Herod | Matchem | Darley Arabian | Byerley Turk | Godolphin Arabian | St. Simon | Ormonde | Pretty Polly
+
+? Name a Formula 1 world champion
+plankton: Lewis Hamilton / Hamilton | Michael Schumacher / Schumacher | Max Verstappen / Verstappen | Ayrton Senna / Senna
+schooler: Sebastian Vettel / Vettel | Fernando Alonso / Alonso | Kimi Räikkönen / Raikkonen | Alain Prost / Prost | Niki Lauda / Lauda | Nico Rosberg / Rosberg | Jenson Button / Button | Mika Häkkinen / Hakkinen | Juan Manuel Fangio / Fangio | Jackie Stewart / Stewart | Nigel Mansell / Mansell | Lando Norris / Norris | Damon Hill
+rare: Jacques Villeneuve | James Hunt / Hunt | Nelson Piquet / Piquet | Emerson Fittipaldi / Fittipaldi | Jim Clark | Graham Hill | Jack Brabham / Brabham | Alberto Ascari / Ascari | Mario Andretti / Andretti | Keke Rosberg | Alan Jones | Jody Scheckter / Scheckter | Denny Hulme / Hulme | John Surtees / Surtees | Jochen Rindt / Rindt
+deepcut: Giuseppe Farina / Nino Farina / Farina | Mike Hawthorn / Hawthorn | Phil Hill | Jack Brabham | Denny Hulme | Jochen Rindt
+
+? Name a golf term
+plankton: Birdie | Eagle | Bogey | Par | Hole in one / Ace | Putt / Putter | Tee | Fairway | Green
+schooler: Albatross / Double eagle | Double bogey | Mulligan | Fore | Bunker / Sand trap | Rough | Caddie / Caddy | Driver | Iron | Wedge | Chip | Slice | Hook | Divot | Handicap | Hazard | Dogleg | Back nine / Front nine | Approach | Drive
+rare: Condor | Shank | Fade | Draw | Lie | Gimme | Stroke play | Match play | Scramble | Skins | Links | Yips | Pitch | Flop shot | Stimp / Stimpmeter | Apron / Fringe | Out of bounds / OB | Provisional | Dormie | Up and down | Sandbagger | Chunk / Fat | Thin / Skull | Whiff | Snowman | Hybrid | Topped
+deepcut: Cabbage | Worm burner | Sandy | Barkie | Arnie | Hogan | Greenie | Ferret | Spoon | Mashie | Niblick | Brassie | Cleek | Jigger | Baffy | Stymie | Lip out | Horseshoe | Nassau | Wolf | Bingo bango bongo | Duff | Foozle | Flagstick / Pin
+krillion: Ostrich | Triple bogey | Quadruple bogey | Hogan Bogey | Moon ball | Texas wedge | Banana ball | Ham-and-egging | Grip it and rip it
+
+? Name a chess term
+plankton: Checkmate | Check | Stalemate | Castling | Pawn | Queen | King
+schooler: En passant | Gambit | Fork | Pin | Skewer | Promotion | Rook | Bishop | Knight | Opening | Endgame | Zugzwang | Blunder | Sacrifice | Draw | Resign | Fianchetto | Grandmaster
+rare: Discovered attack / Discovered check | Double check | Zwischenzug / Intermezzo | Tempo | Desperado | Smothered mate | Back rank mate | Perpetual check | Threefold repetition | Underpromotion | Outpost | Isolated pawn | Doubled pawns | Passed pawn | Pawn storm | Prophylaxis | Swindle | Patzer | Kibitzer | Blitz | Bullet | Elo | Opposition | Triangulation | Battery | Windmill
+deepcut: Zeitnot | J'adoube | Luft | Hanging pawns | Minority attack | Overprotection | Fortress | Lucena | Philidor position | Vancura | Bishop pair | Interference | Deflection | Decoy | X-ray | Greek gift | Anastasia's mate | Boden's mate | Epaulette mate | Arabian mate | Legal's mate | Fool's mate | Scholar's mate
+krillion: Excelsior | Novotny | Grimshaw | Plachutta | Bristol theme | Indian theme | Allumwandlung | Babson task | Selfmate | Helpmate | Retrograde analysis
+
+? Name a dance style
+plankton: Ballet | Hip hop | Salsa | Tango | Tap | Waltz | Breakdancing / Breaking
+schooler: Jazz | Contemporary | Swing | Ballroom | Foxtrot | Cha-cha / Cha cha | Rumba | Samba | Line dancing | Square dance | Disco | Flamenco | Irish dance / Irish step dance | Belly dance | Hula | Pole dance | Twerking | Krumping | Popping | Locking | Vogue / Voguing | Bachata | Merengue | Zumba | Polka | Charleston | Moonwalk
+rare: Lindy hop | Jive | Quickstep | Paso doble | Viennese waltz | Mambo | Kizomba | Zouk | Bhangra | Bharatanatyam | Kathak | Capoeira | Clogging | Can-can | Hustle | Electric slide | Shuffle | Jitterbug | Twist | Mashed potato | Butoh | Haka | Krump | Tutting | Waacking | House | Dancehall | Afrobeat / Afrobeats | Cumbia | Reggaeton | Morris dance | Ceilidh | Contra dance | Hora | Kolo | Sirtaki | Tarantella | Mazurka | Polonaise | Bolero | Fandango | Cossack dance / Hopak
+deepcut: Odissi | Kuchipudi | Manipuri | Mohiniyattam | Kathakali | Sattriya | Garba | Dandiya | Lavani | Ghoomar | Yangge | Lion dance | Dragon dance | Bon Odori | Kecak | Legong | Pendet | Tinikling | Cariñosa | Sega | Kuduro | Azonto | Gwara gwara | Pantsula | Gumboot | Coupé-décalé | Mapouka | Ndombolo | Sardana | Jota | Muñeira | Schuhplattler | Ländler | Quadrille | Galliard | Pavane | Minuet | Gavotte | Allemande | Courante | Sarabande | Gigue
+krillion: Saltarello | Volta / La volta | Branle | Bourrée | Rigaudon | Passepied | Hornpipe | Strathspey | Reel | Slip jig | Sean-nós | Fling / Highland fling | Sword dance | Kolomyjka | Csárdás | Verbunkos | Hambo | Polska | Halling | Springar
+
+? Name a martial art
+plankton: Karate | Kung fu | Taekwondo | Judo | Jiu-jitsu / Brazilian jiu-jitsu / BJJ | Boxing
+schooler: Muay Thai | Aikido | Krav Maga | Kickboxing | Wrestling | Capoeira | Tai chi | Kendo | MMA / Mixed martial arts | Wing Chun | Sumo | Hapkido | Jeet Kune Do
+rare: Sambo | Savate | Silat / Pencak silat | Eskrima / Arnis / Kali | Systema | Kyokushin | Shotokan | Goju-ryu | Iaido | Kyudo | Naginata | Ninjutsu | Bartitsu | Lethwei | Hwa Rang Do | Kalaripayattu | Bokator | Sanda / Sanshou | Baguazhang | Xingyiquan | Shaolin | Choi Kwang Do | Kudo | Shooto | Vale tudo
+deepcut: Glima | Schwingen | Gouren | Lucha canaria | Bataireacht | Singlestick | Pankration | Pehlwani / Kushti | Gatka | Silambam | Musti yuddha | Lerdrit | Krabi krabong | Yaw-Yan | Kino Mutai | Tessenjutsu | Bojutsu | Jukendo | Sumo | Ssireum | Taekkyon | Ba Ji Quan | Drunken boxing | Mantis / Praying mantis | Hung Gar | Choy Li Fut
+krillion: Dambe | Laamb | Nguni stick fighting | Zulu stick fighting | Tahtib | Mukna | Bökh | Kokh | Tegumi | Kuresh | Yağlı güreş / Oil wrestling | Huka-huka | Juego del palo
+
+? Name a type of knitting or crochet stitch
+plankton: Knit / Knit stitch | Purl | Chain / Chain stitch | Single crochet
+schooler: Double crochet | Half double crochet | Treble crochet / Triple crochet | Garter stitch | Stockinette / Stocking stitch | Rib / Ribbing | Seed stitch / Moss stitch | Slip stitch | Cable | Granny square
+rare: Popcorn stitch | Puff stitch | Bobble | Shell stitch | V-stitch | Waffle stitch | Basketweave | Herringbone | Linen stitch | Brioche | Fair Isle | Intarsia | Lace | Yarn over | Kfb | K2tog / Knit two together | SSK | Moss stitch | Magic ring / Magic circle | Front post / Back post | Cluster | Picot
+deepcut: Tunisian simple stitch / Tunisian | Bavarian | Crocodile stitch | Star stitch | Alpine stitch | Bean stitch | Wattle stitch | Thermal stitch | Mesh | Filet | Broomstick lace | Hairpin lace | Bruges lace | Entrelac | Mosaic | Double knitting | Kitchener stitch / Grafting | Duplicate stitch | Twisted stitch | Fisherman's rib | Tuck stitch | Daisy stitch
+krillion: Solomon's knot / Love knot | Catherine wheel | Jasmine stitch | Bullion stitch | Romanian point lace | Irish crochet
+
+? Name a camera or photography term
+plankton: Zoom | Flash | Focus | Lens | Shutter | Selfie
+schooler: Aperture | ISO | Exposure | Shutter speed | Tripod | Filter | Portrait | Landscape | Panorama | Macro | Wide angle | Telephoto | Megapixel | Raw | DSLR | Mirrorless | Bokeh | White balance | Depth of field | Long exposure | HDR | Close-up | Crop | Negative | Film
+rare: F-stop | Focal length | Rule of thirds | Golden hour | Blue hour | Viewfinder | Light meter | Bracketing | Histogram | Vignette / Vignetting | Chromatic aberration | Noise / Grain | Prime lens | Fisheye | Tilt-shift | Hyperfocal | Diffuser | Softbox | Reflector | Backlight | Fill light | Key light | Silhouette | Double exposure | Darkroom | Developer | Fixer | Polaroid
+deepcut: Circle of confusion | Sunny 16 | Reciprocity failure | Zone system | Dodging | Burning | Push processing | Pull processing | Cross processing | Contact sheet | Enlarger | Stop bath | Cyanotype | Daguerreotype | Tintype | Calotype | Platinum print | Gum bichromate | Solarization | Sabattier effect | Rangefinder | Twin-lens reflex / TLR | Bellows | Scheimpflug | Ground glass | Parallax | Fill flash | Rear curtain sync | Light painting
+krillion: Albumen print | Ambrotype | Collodion / Wet plate | Ziatype | Salt print | Lumen print | Anthotype | Chemigram | Mordançage | Vandyke brown | Bromoil
+
+? Name a gemstone
+plankton: Diamond | Ruby | Emerald | Sapphire | Pearl | Amethyst
+schooler: Topaz | Opal | Garnet | Jade | Turquoise | Aquamarine | Peridot | Onyx | Citrine | Quartz | Moonstone | Tanzanite | Tourmaline | Lapis lazuli / Lapis | Amber | Jasper | Agate | Obsidian | Rose quartz
+rare: Alexandrite | Morganite | Spinel | Zircon | Tiger's eye | Bloodstone | Malachite | Carnelian | Labradorite | Kunzite | Iolite | Chrysoberyl | Heliodor | Rhodolite | Tsavorite | Coral | Jet | Sunstone | Fluorite | Chalcedony | Hematite | Pyrite | Rhodochrosite | Sodalite | Chrysoprase | Beryl | Moissanite | Cubic zirconia
+deepcut: Painite | Benitoite | Taaffeite | Grandidierite | Red beryl / Bixbite | Musgravite | Poudretteite | Jeremejevite | Serendibite | Demantoid | Paraiba tourmaline / Paraiba | Padparadscha | Hiddenite | Ammolite | Larimar | Charoite | Sugilite | Seraphinite | Prehnite | Kyanite | Andalusite | Sphene / Titanite | Spessartine | Hauyne | Euclase
+krillion: Red diamond | Black opal | Jadeite | Pezzottaite | Fire opal | Chrysocolla | Variscite | Pietersite | Tugtupite | Eudialyte | Bustamite

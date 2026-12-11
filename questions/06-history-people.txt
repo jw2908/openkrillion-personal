@@ -1,0 +1,138 @@
+? Name a US president who died in office
+plankton: Abraham Lincoln / Lincoln | John F. Kennedy / JFK / Kennedy | Franklin D. Roosevelt / FDR / Franklin Roosevelt
+schooler: William McKinley / McKinley | James Garfield / Garfield
+rare: William Henry Harrison / Harrison | Warren G. Harding / Harding
+deepcut: Zachary Taylor / Taylor
+
+? Name a US president who had a full beard while in office
+plankton: Abraham Lincoln / Lincoln
+schooler: Ulysses S. Grant / Grant
+rare: Rutherford B. Hayes / Hayes | James Garfield / Garfield
+deepcut: Benjamin Harrison
+
+? Name a US vice president who never became president
+plankton: Dick Cheney / Cheney | Al Gore / Gore | Mike Pence / Pence | Kamala Harris / Harris
+schooler: Dan Quayle / Quayle | Walter Mondale / Mondale | Aaron Burr / Burr | Spiro Agnew / Agnew | Nelson Rockefeller / Rockefeller | Hubert Humphrey / Humphrey | JD Vance / Vance
+rare: John C. Calhoun / Calhoun | Henry Wallace | Alben Barkley | Nelson Rockefeller | George Clinton | Elbridge Gerry / Gerry | Dan Quayle | Hannibal Hamlin / Hamlin | Schuyler Colfax / Colfax | Charles Dawes / Dawes | John Nance Garner / Garner
+deepcut: Daniel Tompkins | Richard Mentor Johnson | George M. Dallas | William R. King | John C. Breckinridge / Breckinridge | Henry Wilson | William A. Wheeler | Thomas Hendricks | Levi Morton | Adlai Stevenson I | Garret Hobart / Hobart | Charles Fairbanks | James S. Sherman | Thomas R. Marshall | Charles Curtis / Curtis
+
+? Name a person who has won two Nobel Prizes
+plankton: Marie Curie / Curie
+schooler: Linus Pauling / Pauling
+rare: John Bardeen / Bardeen | Frederick Sanger / Sanger
+deepcut: Barry Sharpless / K. Barry Sharpless / Sharpless
+krillion: Red Cross / International Committee of the Red Cross / ICRC | UNHCR
+
+? Name a famous ship that sank
+plankton: Titanic | Lusitania | Edmund Fitzgerald
+schooler: Bismarck | Mary Rose | Vasa | Andrea Doria | USS Arizona / Arizona | Britannic | Costa Concordia | Yamato | Kursk | Endurance | Wilhelm Gustloff | Empress of Ireland | General Belgrano / Belgrano
+rare: Sultana | Hood / HMS Hood | Indianapolis / USS Indianapolis | Thresher | Scorpion | Eastland | Estonia | Doña Paz / Dona Paz | Sewol | Batavia | Whydah | Queen Anne's Revenge | Bounty | Erebus | Terror | La Belle | Mars | Housatonic | Monitor
+deepcut: Atocha / Nuestra Señora de Atocha | Le Joola | Princess Alice | SS Central America | Arctic | Wilhelmina | Lancastria | Cap Arcona | Goya | Junyo Maru | Royal Charter | Kiangya | Mont-Blanc | Rose-Noëlle | Waratah | Baychimo
+krillion: Teazer | Hunley | Mohegan | Atlantic | Pomona | Valencia | Larchmont | Lady Elgin
+
+? Name a Roman emperor
+plankton: Augustus | Nero | Caligula | Marcus Aurelius
+schooler: Tiberius | Claudius | Hadrian | Trajan | Constantine | Commodus | Vespasian | Titus | Domitian | Diocletian | Caracalla
+rare: Galba | Otho | Vitellius | Nerva | Antoninus Pius | Lucius Verus | Septimius Severus | Geta | Elagabalus / Heliogabalus | Severus Alexander | Aurelian | Theodosius | Julian / Julian the Apostate | Valentinian | Romulus Augustulus | Justinian
+deepcut: Pertinax | Didius Julianus | Macrinus | Maximinus Thrax | Gordian I | Gordian II | Gordian III | Philip the Arab | Decius | Valerian | Gallienus | Claudius Gothicus | Probus | Carus | Numerian | Carinus | Maximian | Galerius | Constantius Chlorus | Licinius | Jovian | Valens | Gratian | Honorius | Arcadius | Majorian | Anthemius
+krillion: Pupienus | Balbinus | Aemilian | Quintillus | Tacitus | Florian | Hostilian | Trebonianus Gallus | Volusian | Olybrius | Glycerius | Julius Nepos | Petronius Maximus | Avitus
+
+? Name a wife of Henry VIII
+plankton: Anne Boleyn / Boleyn | Catherine of Aragon
+schooler: Jane Seymour / Seymour | Anne of Cleves
+rare: Catherine Howard / Kathryn Howard | Catherine Parr / Katherine Parr
+
+? Name a famous pirate
+plankton: Blackbeard / Edward Teach | Captain Kidd / William Kidd
+schooler: Anne Bonny | Mary Read | Calico Jack / Jack Rackham | Henry Morgan / Captain Morgan | Black Bart / Bartholomew Roberts | Francis Drake | Barbarossa | Grace O'Malley | Ching Shih / Zheng Yi Sao | Jean Lafitte | Stede Bonnet
+rare: Samuel Bellamy / Black Sam Bellamy | Henry Every / Henry Avery | Edward Low | Charles Vane | Benjamin Hornigold | Thomas Tew | François l'Olonnais / L'Olonnais | Olivier Levasseur / La Buse | Howell Davis | Stede Bonnet | William Dampier | Hayreddin Barbarossa | Oruç Reis
+deepcut: Rachel Wall | Jeanne de Clisson | Sayyida al-Hurra | Cheung Po Tsai | Zheng Zhilong | Koxinga | Klaus Störtebeker | Eustace the Monk | Bartholomew Sharp | Edward England | John Taylor | Christopher Condent | George Lowther | Francis Spriggs | Roche Braziliano | Henri Caesar
+krillion: Alwilda | Teuta | Grace O'Malley | Jacquotte Delahaye | Anne Dieu-le-Veut | Charlotte de Berry | Lai Choi San
+
+? Name a person who has walked on the Moon
+plankton: Neil Armstrong / Armstrong | Buzz Aldrin / Aldrin
+schooler: Alan Shepard / Shepard | Pete Conrad / Conrad | Gene Cernan / Cernan | Jim Irwin / James Irwin
+rare: Alan Bean / Bean | Edgar Mitchell / Mitchell | David Scott / Scott | John Young / Young | Charlie Duke / Charles Duke / Duke | Harrison Schmitt / Jack Schmitt / Schmitt
+
+? Name a famous horse from history or fiction
+plankton: Seabiscuit | Secretariat | Black Beauty | Mister Ed / Mr. Ed | Trojan Horse
+schooler: Silver | Trigger | Bucephalus | Pegasus | Shadowfax | Spirit | Maximus | Bullseye | Binky | War Horse / Joey | Black Stallion / The Black | Man o' War | American Pharoah | Phar Lap | Seattle Slew | Artax | Sleipnir | Hidalgo
+rare: Incitatus | Marengo | Copenhagen | Traveller | Comanche | Sergeant Reckless | Clever Hans | Scout | Champion | Topper | Buttermilk | Silver Blaze | Rocinante | Bree | Boxer | Black Bess | Arion | Brego | Epona | Agro | Roach | Applejack | Bill | Philippe
+deepcut: Babieca | Kanthaka | Morzillo | Palomo | Little Sorrel | Cincinnati | Blueskin | Nelson | Old Whitey | Winnie / Winchester | Kincsem | Eclipse | Ruffian | Zenyatta | Arkle | Red Rum | Frankel | Shergar | Hambletonian | Justify | Barbaro | Smarty Jones | Winx | Makybe Diva
+krillion: Bayard | Gringolet | Tencendur | Veillantif | Hrímfaxi | Skinfaxi | Lampon | Xanthus | Balius
+
+? Name a famous dog from history, film or TV
+plankton: Lassie | Scooby-Doo / Scooby Doo | Snoopy | Clifford | Beethoven | Air Bud / Buddy
+schooler: Rin Tin Tin | Toto | Marley | Hachiko | Laika | Balto | Old Yeller | Benji | Odie | Pluto | Goofy | Brian / Brian Griffin | Santa's Little Helper | Bolt | Dug | Scrappy-Doo | Lady | Tramp | Pongo | Perdita | Slinky / Slinky Dog | Gromit | Spuds MacKenzie | Bullseye | Fang
+rare: Togo | Greyfriars Bobby | Sergeant Stubby | Fala | Checkers | Bo | Millie | Barry | Wishbone | Eddie | Comet | Krypto | Hooch | Cujo | K-9 | Fido | Ace the Bat-Hound | Gnasher | Snowy | Dogmeat | Gaspode | Fluffy | Nana | Toby | Spike | Muttley | Droopy | Astro | Pal | Uggie | Ein | Akamaru | Courage
+deepcut: Owney | Bobbie the Wonder Dog | Smoky | Jack | Pickles | Peritas | Gelert | Argos | Boatswain | Tama | Nipper | Petey | Hector | Jofi | Diamond | Blondi | Bummer | Lazarus | Strelka | Belka | Swansea Jack | Shep | Mancs
+krillion: Bummer and Lazarus | Station Jim | Owney | Bob the Railway Dog | Stubby | Kuno | Sallie | Chips | Seaman
+
+? Name an ancient wonder of the world
+plankton: Great Pyramid of Giza / Pyramids / Great Pyramid | Colossus of Rhodes / Colossus
+schooler: Hanging Gardens of Babylon / Hanging Gardens | Lighthouse of Alexandria / Pharos | Statue of Zeus at Olympia / Statue of Zeus
+rare: Temple of Artemis at Ephesus / Temple of Artemis
+deepcut: Mausoleum at Halicarnassus / Mausoleum of Halicarnassus / Mausoleum
+
+? Name a famous painting
+plankton: Mona Lisa | The Starry Night / Starry Night | The Scream | The Last Supper | Girl with a Pearl Earring
+schooler: The Persistence of Memory | The Birth of Venus | American Gothic | The Night Watch | Guernica | The Kiss | Water Lilies | Sunflowers | Nighthawks | The Creation of Adam | The Great Wave off Kanagawa / The Great Wave | Whistler's Mother | Las Meninas | The Son of Man | Liberty Leading the People | Campbell's Soup Cans
+rare: The Garden of Earthly Delights | The Arnolfini Portrait | Christina's World | The Raft of the Medusa | Saturn Devouring His Son | The Third of May 1808 | A Sunday Afternoon on the Island of La Grande Jatte | Impression, Sunrise | Olympia | Luncheon on the Grass / Le Déjeuner sur l'herbe | Wanderer above the Sea of Fog | The Hay Wain | The Fighting Temeraire | Ophelia | The Lady of Shalott | The School of Athens | The Ambassadors | Les Demoiselles d'Avignon | Composition with Red, Blue and Yellow | Number 5 | The Treachery of Images | Gare Saint-Lazare | Bal du moulin de la Galette | The Card Players | The Gleaners | Washington Crossing the Delaware | The Hunters in the Snow | Dogs Playing Poker
+deepcut: The Tower of Babel | Netherlandish Proverbs | Judith Slaying Holofernes | The Death of Marat | Oath of the Horatii | The Nightmare | Isle of the Dead | Ivan the Terrible and His Son Ivan | The Ninth Wave | Barge Haulers on the Volga | Black Square | Ghent Altarpiece | Primavera | The Swing | The Tempest | Las Hilanderas | Wheatfield with Crows | The Potato Eaters | Bedroom in Arles | Café Terrace at Night | Snap the Whip | The Gross Clinic | Nude Descending a Staircase | Boulevard Montmartre | Le Bonheur de vivre | The Dance | Broadway Boogie Woogie | Lavender Mist
+krillion: The Fall of the Rebel Angels | The Arnolfini Wedding | Saint Francis in the Desert | The Death of Sardanapalus | The Ship of Fools | The Battle of Alexander at Issus | The Monk by the Sea | Flaming June | Pilgrimage to the Island of Cythera | Sleeping Gypsy
+
+? Name a famous composer of classical music
+plankton: Mozart | Beethoven | Bach | Chopin | Vivaldi
+schooler: Tchaikovsky | Handel | Haydn | Brahms | Schubert | Debussy | Wagner | Verdi | Puccini | Liszt | Strauss | Stravinsky | Rachmaninoff | Mendelssohn | Schumann | Dvorak / Dvořák | Grieg | Ravel | Mahler | Holst | Elgar | Pachelbel | Satie | Gershwin | Copland | Bernstein
+rare: Prokofiev | Shostakovich | Sibelius | Bizet | Saint-Saëns / Saint-Saens | Rossini | Berlioz | Mussorgsky | Rimsky-Korsakov | Bruckner | Telemann | Purcell | Monteverdi | Palestrina | Bartók / Bartok | Fauré / Faure | Vaughan Williams | Britten | Barber | Glass / Philip Glass | Reich / Steve Reich | Arvo Pärt / Part | Gounod | Offenbach | Albinoni | Corelli | Scarlatti | Rameau | Lully | Gluck | Paganini | Smetana | Borodin | Janáček / Janacek | Ives | Cage / John Cage | Schoenberg
+deepcut: Hildegard von Bingen / Hildegard | Josquin des Prez / Josquin | Byrd | Tallis | Gesualdo | Buxtehude | Biber | Couperin | Pergolesi | Boccherini | Clementi | Hummel | Weber | Donizetti | Bellini | Meyerbeer | Franck | Chausson | Chabrier | Delibes | Massenet | Lalo | Respighi | Busoni | Scriabin | Glazunov | Medtner | Szymanowski | Nielsen | Messiaen | Ligeti | Penderecki | Górecki | Xenakis | Varèse | Webern | Berg | Hindemith | Korngold | Poulenc | Milhaud | Honegger | Villa-Lobos | Ginastera | Piazzolla
+krillion: Alkan | Sorabji | Gottschalk | Conlon Nancarrow / Nancarrow | Lili Boulanger | Fanny Mendelssohn | Clara Schumann | Amy Beach | Florence Price | Chevalier de Saint-Georges / Joseph Bologne | Barbara Strozzi | Zelenka | Dussek | Kalliwoda | Raff | Reger
+
+? Name a famous inventor
+plankton: Thomas Edison / Edison | Nikola Tesla / Tesla | Alexander Graham Bell / Graham Bell | Benjamin Franklin / Franklin | Wright brothers / Orville Wright / Wilbur Wright
+schooler: Leonardo da Vinci / Da Vinci | Henry Ford / Ford | Johannes Gutenberg / Gutenberg | James Watt / Watt | Eli Whitney / Whitney | Samuel Morse / Morse | Guglielmo Marconi / Marconi | Alfred Nobel / Nobel | Archimedes | George Washington Carver / Carver | Steve Jobs | Tim Berners-Lee
+rare: Hedy Lamarr / Lamarr | John Logie Baird / Baird | Charles Babbage / Babbage | Ada Lovelace | Karl Benz / Benz | Rudolf Diesel / Diesel | George Stephenson / Stephenson | Elias Howe | Isaac Singer | Cyrus McCormick | Louis Braille / Braille | Louis Daguerre | Philo Farnsworth / Farnsworth | Garrett Morgan | Granville Woods | Lewis Latimer | Willis Carrier | Les Paul | Dean Kamen | Hero of Alexandria | Cai Lun | Zhang Heng
+deepcut: Nicéphore Niépce / Niepce | Joseph-Marie Jacquard / Jacquard | Richard Arkwright | James Hargreaves | Samuel Crompton | John Kay | Edmund Cartwright | Charles Goodyear | George Westinghouse | Elisha Otis | Joseph Swan | Hiram Maxim | Richard Gatling | Mary Anderson | Margaret Knight | Josephine Cochrane | Stephanie Kwolek | Percy Spencer | Ruth Wakefield | Earl Dickson | Bette Nesmith Graham | Spencer Silver | Arthur Fry
+krillion: Ctesibius | Al-Jazari | Ma Jun | Su Song | Bi Sheng | Cornelis Drebbel | Denis Papin | Thomas Newcomen | Jethro Tull | Sarah Boone | Madam C. J. Walker
+
+? Name a famous explorer
+plankton: Christopher Columbus / Columbus | Marco Polo | Lewis and Clark / Meriwether Lewis / William Clark | Ferdinand Magellan / Magellan
+schooler: Vasco da Gama / Da Gama | James Cook / Captain Cook | Leif Erikson / Leif Ericson | Amerigo Vespucci / Vespucci | Hernán Cortés / Cortes | Francisco Pizarro / Pizarro | Ponce de León / Ponce de Leon | Henry Hudson / Hudson | Ernest Shackleton / Shackleton | Roald Amundsen / Amundsen | Robert Falcon Scott / Scott | Edmund Hillary / Hillary | Sacagawea | Zheng He | Ibn Battuta | Jacques Cartier / Cartier | Samuel de Champlain / Champlain | Hernando de Soto / De Soto | Bartolomeu Dias / Dias | John Cabot / Cabot | Walter Raleigh / Raleigh | David Livingstone / Livingstone
+rare: Tenzing Norgay / Tenzing | Robert Peary / Peary | Matthew Henson / Henson | Henry Morton Stanley / Stanley | Abel Tasman / Tasman | Vitus Bering / Bering | Francisco de Orellana / Orellana | Juan Sebastián Elcano / Elcano | Jacques Cousteau / Cousteau | Fridtjof Nansen / Nansen | John Franklin / Franklin | Richard Burton | John Hanning Speke / Speke | Mungo Park | Alexander von Humboldt / Humboldt | Zebulon Pike | La Salle | Coronado / Francisco Vázquez de Coronado | Erik the Red | Yuri Gagarin | Hanno the Navigator / Hanno | Xuanzang
+deepcut: Pytheas | Ahmad ibn Fadlan / Ibn Fadlan | Willem Barentsz / Barentsz | Martin Frobisher | John Davis | William Baffin | Louis Antoine de Bougainville / Bougainville | La Pérouse / La Perouse | Matthew Flinders / Flinders | Burke and Wills | Ludwig Leichhardt | Gertrude Bell | Isabella Bird | Freya Stark | Mary Kingsley | Douglas Mawson | Nathaniel Palmer | Fabian von Bellingshausen | Jedediah Smith | John Wesley Powell | Ida Pfeiffer | Hsu Hsia-ke / Xu Xiake | Estevanico
+krillion: Afanasy Nikitin | Benjamin of Tudela | Rabban Bar Sauma | Faxian | Giovanni da Pian del Carpine | William of Rubruck | Odoric of Pordenone | Alexandra David-Néel | Jeanne Baret | Ranulph Fiennes | Brendan the Navigator / Saint Brendan
+
+? Name a pharaoh of ancient Egypt
+plankton: Tutankhamun / King Tut / Tut | Cleopatra | Ramesses II / Ramses / Ramesses
+schooler: Khufu / Cheops | Akhenaten | Hatshepsut | Nefertiti | Thutmose III / Thutmose | Djoser / Zoser | Khafre / Chephren | Menkaure / Mycerinus | Seti I / Seti
+rare: Amenhotep III / Amenhotep | Narmer / Menes | Sneferu | Ptolemy / Ptolemy I | Ahmose I / Ahmose | Merneptah | Ramesses III | Psamtik | Taharqa | Smenkhkare | Ay | Horemheb | Pepi II
+deepcut: Unas | Teti | Userkaf | Sahure | Mentuhotep II | Senusret III / Senusret | Amenemhat III | Sobekneferu | Khasekhemwy | Den | Djet | Hor-Aha | Thutmose IV | Amenhotep II | Necho II | Piye | Shabaka | Nectanebo II | Caesarion / Ptolemy XV | Shoshenq I / Sheshonq
+krillion: Iry-Hor | Ka | Scorpion I / Scorpion | Seth-Peribsen | Nebka | Huni | Neferefre | Merenre | Twosret | Amyrtaeus
+
+? Name a famous scientist who was a woman
+plankton: Marie Curie | Rosalind Franklin | Jane Goodall
+schooler: Ada Lovelace | Katherine Johnson | Grace Hopper | Rachel Carson | Dian Fossey | Lise Meitner | Sally Ride | Mae Jemison | Hedy Lamarr | Florence Nightingale | Barbara McClintock | Jennifer Doudna
+rare: Dorothy Hodgkin | Emmy Noether | Chien-Shiung Wu | Vera Rubin | Henrietta Leavitt | Cecilia Payne-Gaposchkin / Cecilia Payne | Caroline Herschel | Mary Anning | Irène Joliot-Curie / Irene Joliot-Curie | Gertrude Elion | Rita Levi-Montalcini | Tu Youyou | Jocelyn Bell Burnell | Hypatia | Maria Mitchell | Émilie du Châtelet / Emilie du Chatelet | Sophie Germain | Mary Somerville | Lynn Margulis | Elizabeth Blackwell | Katalin Karikó / Kariko | Frances Arnold | Donna Strickland | Andrea Ghez | Emmanuelle Charpentier | Maryam Mirzakhani
+deepcut: Inge Lehmann | Marie Tharp | Annie Jump Cannon | Williamina Fleming | Maria Goeppert Mayer | Gerty Cori | Rosalyn Yalow | Christiane Nüsslein-Volhard | Barbara Liskov | Margaret Hamilton | Dorothy Vaughan | Mary Jackson | Alice Ball | Nettie Stevens | Esther Lederberg | Kathleen Lonsdale | Rosalind Picard | Sofia Kovalevskaya | Maria Sibylla Merian | Ellen Swallow Richards | Alice Hamilton | Tikvah Alper | Hertha Ayrton | Harriet Brooks | Edith Clarke
+krillion: Wang Zhenyi | Fatima al-Fihri | Trotula | Merit-Ptah | Agnodice | Laura Bassi | Maria Gaetana Agnesi | Mary the Jewess / Maria the Jewess | Marthe Gautier | Ynes Mexia
+
+? Name a famous duel
+plankton: Hamilton and Burr / Hamilton–Burr / Aaron Burr and Alexander Hamilton
+schooler: Andrew Jackson and Charles Dickinson / Jackson–Dickinson | Pushkin and d'Anthès / Pushkin | Lermontov | Musashi and Kojiro / Miyamoto Musashi | David and Goliath
+rare: Burr–Hamilton | Duke of Wellington and Lord Winchilsea / Wellington | Lincoln and Shields / Abraham Lincoln and James Shields | Broderick–Terry | Button Gwinnett and Lachlan McIntosh / Button Gwinnett | Stephen Decatur and James Barron / Decatur | Castlereagh and Canning | Hector and Achilles | Gunfight at the O.K. Corral
+deepcut: Évariste Galois / Galois | Ferdinand Lassalle / Lassalle | Clemenceau | Jarnac | La Maupin | Mignons | Cilley–Graves | Benton and Lucas | Hickok–Tutt / Wild Bill Hickok
+krillion: Mohun–Hamilton | Sheridan and Mathews | Pistols at Weehawken | The Duel of the Mignons
+
+? Name a city that has been a capital of China
+plankton: Beijing | Nanjing
+schooler: Xi'an / Xian / Chang'an | Luoyang | Hangzhou | Kaifeng
+rare: Anyang | Chongqing | Wuhan | Taipei | Datong | Handan | Zhengzhou
+deepcut: Xianyang | Ye | Pingcheng | Yinxu | Haojing | Linzi | Shangqiu
+krillion: Khanbaliq | Dadu | Shangdu / Xanadu | Bianjing | Lin'an | Jinling
+
+? Name a Founding Father of the United States
+plankton: George Washington / Washington | Thomas Jefferson / Jefferson | Benjamin Franklin / Franklin | Alexander Hamilton / Hamilton | John Adams
+schooler: James Madison / Madison | John Jay / Jay | Samuel Adams | John Hancock / Hancock | Patrick Henry | Paul Revere | Thomas Paine / Paine | James Monroe | Gouverneur Morris | Aaron Burr
+rare: Roger Sherman / Sherman | George Mason / Mason | Robert Morris | John Dickinson | Benjamin Rush / Rush | Elbridge Gerry / Gerry | Charles Carroll | Richard Henry Lee | Caesar Rodney | James Wilson | Edmund Randolph | Charles Cotesworth Pinckney / Pinckney | John Witherspoon | Button Gwinnett | Rufus King | Oliver Ellsworth
+deepcut: Lyman Hall | George Walton | William Whipple | Josiah Bartlett | Matthew Thornton | Francis Lewis | Lewis Morris | Philip Livingston | Abraham Clark | John Hart | Richard Stockton | Francis Hopkinson | George Clymer | Thomas McKean | George Read | Samuel Chase | William Paca | Thomas Stone | Carter Braxton | Thomas Nelson Jr. | Arthur Middleton | Thomas Heyward Jr. | Edward Rutledge | Joseph Hewes | William Hooper | John Penn
+krillion: Thomas Lynch Jr. | William Floyd | Stephen Hopkins | William Ellery | Oliver Wolcott | William Williams | Samuel Huntington | Abraham Baldwin | Daniel of St. Thomas Jenifer | Jacob Broom | Gunning Bedford Jr.
