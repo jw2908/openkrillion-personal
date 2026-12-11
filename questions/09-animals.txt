@@ -1,0 +1,76 @@
+? Name a breed of sheep
+plankton: Merino | Suffolk | Dorset
+schooler: Jacob | Texel | Cheviot | Shetland | Romney | Lincoln | Leicester / Border Leicester | Hampshire | Southdown | Corriedale | Rambouillet | Icelandic | Herdwick
+rare: Wensleydale | Swaledale | Soay | Karakul | Awassi | Dorper | Katahdin | Navajo-Churro / Churro | Valais Blacknose | Hebridean | Blue-faced Leicester | Columbia | Targhee | East Friesian | Finnsheep / Finn | Romanov | Babydoll / Babydoll Southdown | Clun Forest | Oxford | Shropshire | Ryeland | Gotland
+deepcut: Ouessant / Ouessant sheep | Manx Loaghtan | Dalesbred | Rough Fell | North Ronaldsay | Boreray | Polwarth | Drysdale | Black Welsh Mountain | Badger Face | Zwartbles | Charollais | Île-de-France | Bergamasca | Lacaune | Tsigai | Racka | Jacob | Damara | Barbados Blackbelly | St. Croix | Gulf Coast Native | Tunis | Cotswold | Teeswater | Portland
+krillion: Leicester Longwool | Whitefaced Woodland | Greyface Dartmoor | Norfolk Horn | Castlemilk Moorit | Lonk | Derbyshire Gritstone | Herik | Skudde | Bentheimer
+
+? Name a breed of cat
+plankton: Siamese | Persian | Maine Coon | Sphynx / Sphinx | Ragdoll
+schooler: Bengal | British Shorthair | Scottish Fold | Russian Blue | Abyssinian | Birman | Burmese | Himalayan | Norwegian Forest | Savannah | American Shorthair | Exotic Shorthair | Siberian | Munchkin | Devon Rex | Cornish Rex | Manx
+rare: Turkish Van | Turkish Angora | Egyptian Mau | Ocicat | Tonkinese | Bombay | Chartreux | Balinese | Oriental / Oriental Shorthair | Somali | Ragamuffin | Selkirk Rex | LaPerm | Japanese Bobtail | American Curl | Havana Brown | Singapura | Korat | Snowshoe | Toyger | Pixie-bob | Nebelung | Cymric | Peterbald | Donskoy | Lykoi
+deepcut: Khao Manee | Sokoke | Burmilla | Chausie | Serengeti | Kurilian Bobtail | American Bobtail | Ukrainian Levkoy | Minskin | Bambino | Dwelf | Elf | Kinkalow | Napoleon / Minuet | Lambkin | Highlander | Cheetoh | Ojos Azules | Aegean | Cyprus | Arabian Mau | Thai | Australian Mist | Asian | Tiffanie | Burmilla
+krillion: Raas | Mandalay | Brazilian Shorthair | Sam Sawet | Suphalak | Ussuri | Kanaani | Chantilly-Tiffany | York Chocolate | Mekong Bobtail
+
+? Name a dog breed with "terrier" in its name
+plankton: Yorkshire Terrier / Yorkie | Jack Russell Terrier / Jack Russell | Boston Terrier | Bull Terrier | Pit Bull Terrier / Pit bull
+schooler: Scottish Terrier / Scottie | West Highland White Terrier / Westie | Airedale Terrier / Airedale | Fox Terrier / Wire Fox Terrier | Staffordshire Bull Terrier / Staffy | Border Terrier | Cairn Terrier | Rat Terrier | Irish Terrier | Welsh Terrier | Tibetan Terrier | Silky Terrier | Australian Terrier
+rare: Kerry Blue Terrier | Bedlington Terrier | Dandie Dinmont Terrier | Norfolk Terrier | Norwich Terrier | Skye Terrier | Sealyham Terrier | Lakeland Terrier | Manchester Terrier | Parson Russell Terrier | Soft-coated Wheaten Terrier / Wheaten | American Staffordshire Terrier / AmStaff | Miniature Bull Terrier | Toy Fox Terrier | Patterdale Terrier | Black Russian Terrier | Russell Terrier
+deepcut: Glen of Imaal Terrier | Cesky Terrier | German Hunting Terrier / Jagdterrier | Teddy Roosevelt Terrier | Brazilian Terrier | Japanese Terrier | Chilean Fox Terrier | American Hairless Terrier | Kromfohrländer | Plummer Terrier | Bohemian Terrier | Feist / Mountain Feist | Welsh Terrier
+krillion: Old English Black and Tan Terrier | Paisley Terrier | Clydesdale Terrier | Fell Terrier | Sporting Lucas Terrier | Jack Russell | Tenterfield Terrier | Bull and Terrier
+
+? Name an animal that lives in Antarctica
+plankton: Penguin / Emperor penguin | Seal / Leopard seal | Whale
+schooler: Krill | Orca / Killer whale | Albatross | Adelie penguin | Weddell seal | Elephant seal | Chinstrap penguin | Gentoo penguin | Fur seal / Antarctic fur seal | Crabeater seal | Blue whale | Humpback whale | Petrel / Snow petrel
+rare: Skua | Ross seal | Icefish | Antarctic toothfish | Macaroni penguin | King penguin | Giant petrel | Antarctic tern | Sheathbill / Snowy sheathbill | Minke whale | Sperm whale | Colossal squid | Southern right whale | Cormorant / Antarctic shag | Fin whale | Sei whale
+deepcut: Belgica antarctica / Antarctic midge | Springtail | Tardigrade | Nematode | Sea spider | Antarctic octopus | Sea star | Sea cucumber | Nemertean worm / Ribbon worm | Rotifer | Mite | Hourglass dolphin | Arnoux's beaked whale | Dove prion / Prion | Wilson's storm petrel | Cape petrel | Light-mantled albatross | Wandering albatross
+krillion: Glass sponge | Antarctic scale worm | Giant isopod | Scaleless dragonfish | Antarctic silverfish | Southern elephant seal
+
+? Name an animal with a weird or funny name
+plankton: Blobfish | Platypus | Narwhal | Aye-aye
+schooler: Axolotl | Tasmanian devil | Blue-footed booby / Booby | Sloth | Pink fairy armadillo | Sea pig | Wobbegong | Dik-dik | Tufted titmouse / Titmouse | Fossa | Quokka | Shoebill | Okapi | Tarsier | Pangolin | Numbat | Bilby | Kakapo | Dumbo octopus | Sarcastic fringehead
+rare: Satanic leaf-tailed gecko | Raspberry crazy ant | Spiny lumpsucker | Fried egg jellyfish | Sparklemuffin | Boops boops | Chicken turtle | Wunderpus / Wunderpus photogenicus | Agra cadabra | Pleasing fungus beetle | Pink fairy | Screaming hairy armadillo | Hellbender | Naked mole-rat | Gerenuk | Zorilla | Saiga | Tufted deer | Sunda colugo | Babirusa | Markhor | Takin | Matamata | Long-wattled umbrellabird | Hoatzin | Frogmouth | Bush dog | Maned wolf | Irrawaddy dolphin | Patagonian mara
+deepcut: Thorny devil | Bone-house wasp | Tasselled wobbegong | Monkeyface prickleback | Slippery dick | Dwarf mongoose | Hairy frogfish | Red-lipped batfish | Pinocchio frog | Shrimp goby | Ice cream cone worm | Bobbit worm | Hagfish | Snot otter | Wolf eel | Crested tit | Bananaquit | Wrybill | Pitohui | Cock-of-the-rock | Great potoo | Rhinoceros hornbill | Spix's disc-winged bat | Wrinkle-faced bat | Hammer-headed bat | Tube-nosed bat
+krillion: Sparklemuffin peacock spider | Ba humbugi | Pieza kake | Pheidole harrisonfordi | Anophthalmus hitleri | Agathidium vaderi | Aptostichus barackobamai | Arthurdactylus conandoylei | Heerz lukenatcha | Pieza pi
+
+? Name a shark
+plankton: Great white | Hammerhead | Tiger shark | Bull shark | Whale shark
+schooler: Mako / Shortfin mako | Nurse shark | Basking shark | Blue shark | Lemon shark | Megalodon | Goblin shark | Greenland shark | Thresher | Blacktip / Blacktip reef shark | Whitetip / Oceanic whitetip | Reef shark | Leopard shark | Angel shark | Sand tiger
+rare: Frilled shark | Megamouth | Cookiecutter | Wobbegong | Bonnethead | Porbeagle | Dogfish / Spiny dogfish | Sixgill / Bluntnose sixgill | Sevengill | Zebra shark | Epaulette shark | Port Jackson | Horn shark | Silky shark | Dusky shark | Sandbar shark | Galapagos shark | Salmon shark | Sleeper shark | Lantern shark | Swell shark | Catshark | Saw shark | Bramble shark | Grey reef shark
+deepcut: Pocket shark | Ninja lanternshark | Pyjama shark | Crocodile shark | Kitefin shark | Gulper shark | Velvet belly | Tasselled wobbegong | Whitefin hammerhead | Winghead shark | Scalloped hammerhead | Great hammerhead | Smooth hammerhead | Ganges shark | Speartooth shark | Pondicherry shark | Daggernose shark | Viper dogfish | Frill | Prickly shark | Draughtsboard shark | Banded houndshark | Leopard catshark
+krillion: Dwarf lanternshark | Shortnose sawshark | Taillight shark | Pygmy shark | Spined pygmy shark | Bigeye houndshark | Coral catshark | Lollipop catshark | Ghost catshark | Helicoprion | Stethacanthus | Cladoselache
+
+? Name an insect that is not a fly, ant or bee
+plankton: Butterfly | Beetle | Grasshopper | Ladybug / Ladybird | Cockroach | Dragonfly | Moth | Cricket
+schooler: Wasp | Hornet | Termite | Praying mantis / Mantis | Firefly / Lightning bug | Stick insect / Walking stick | Flea | Louse / Lice | Aphid | Cicada | Earwig | Weevil | Locust | Damselfly | Silverfish | Katydid | Bed bug | Stink bug | Water strider | Scarab / Dung beetle | Stag beetle
+rare: Mayfly | Lacewing | Caddisfly | Stonefly | Scorpionfly | Antlion | Leafhopper | Treehopper | Planthopper | Thrips | Springtail | Mealybug | Scale insect | Whitefly | Leaf insect | Hercules beetle | Goliath beetle | Bombardier beetle | Assassin bug | Water boatman | Backswimmer | Giant water bug | Dobsonfly | Hellgrammite | Snakefly | Book louse | Webspinner | Rhinoceros beetle | Jewel beetle | Click beetle | Tiger beetle
+deepcut: Bristletail | Zorapteran / Angel insect | Gladiator / Heelwalker / Mantophasmatodea | Ice crawler / Grylloblattodea | Rock crawler | Twisted-wing parasite / Strepsiptera | Owlfly | Mantisfly | Alderfly | Thorn bug | Lantern bug | Spittlebug / Froghopper | Velvet ant | Cuckoo wasp | Fig wasp | Tarantula hawk | Emerald cockroach wasp | Ensign wasp | Sawfly | Horntail | Giraffe weevil | Violin beetle | Titan beetle | Wētā / Weta | Mole cricket | Jerusalem cricket / Potato bug
+krillion: Lord Howe Island stick insect / Tree lobster | Hickory horned devil | Brazilian treehopper | Puss caterpillar | Atlas moth | Comet moth | Madagascan sunset moth | Rosy maple moth | Poodle moth
+
+? Name an animal that can regrow a body part
+plankton: Starfish / Sea star | Lizard / Gecko | Axolotl
+schooler: Salamander | Newt | Planarian / Flatworm | Earthworm | Crab | Lobster | Deer (antlers) / Deer | Octopus | Zebrafish | Spider | Sea cucumber | Hydra
+rare: Spiny mouse / African spiny mouse | Crayfish | Shrimp | Jellyfish / Immortal jellyfish | Sponge | Tadpole / Frog tadpole | Sea squirt | Ribbon worm | Sea urchin | Brittle star | Shark (teeth) / Shark | Skink | Anole | Tegu
+deepcut: Acoel worm | Turritopsis | Bristle worm | Nemertean | Ctenophore / Comb jelly | Sea anemone | Coral | Feather star | Crinoid | Moose (antlers) / Moose | Elk | Caribou / Reindeer
+krillion: Ambystoma | Notophthalmus | Schmidtea mediterranea | Hofstenia | Nematostella
+
+? Name an animal that is extinct
+plankton: Dodo | Dinosaur / T rex | Woolly mammoth / Mammoth | Sabre-toothed tiger / Saber-toothed cat / Smilodon | Megalodon
+schooler: Passenger pigeon | Tasmanian tiger / Thylacine | Great auk | Mastodon | Moa | Quagga | Woolly rhinoceros | Dire wolf | Steller's sea cow | Irish elk | Cave bear | Western black rhinoceros | Baiji / Yangtze river dolphin | Pyrenean ibex | Golden toad | Aurochs
+rare: Carolina parakeet | Heath hen | Labrador duck | Elephant bird | Haast's eagle | Glyptodon | Megatherium / Giant ground sloth | Diprotodon | Thylacoleo / Marsupial lion | Caribbean monk seal | Japanese sea lion | Bubal hartebeest | Bluebuck | Atlas bear | Barbary lion | Caspian tiger | Javan tiger | Bali tiger | Falkland Islands wolf / Warrah | Huia | Kauai O'o | Pinta Island tortoise / Lonesome George | Zanzibar leopard | Toolache wallaby | Ivory-billed woodpecker | Eastern cougar | Formosan clouded leopard
+deepcut: Xerces blue | Rocky Mountain locust | Schomburgk's deer | Sea mink | Toolache | Pig-footed bandicoot | Desert rat-kangaroo | Lesser bilby | Crescent nail-tail wallaby | Christmas Island pipistrelle | Bramble Cay melomys | Po'ouli | Stephens Island wren | Laughing owl | Bushwren | South Island kokako | Reunion ibis | Rodrigues solitaire | Mauritius blue pigeon | Seychelles parakeet | Cuban macaw | Guadalupe caracara | Slender-billed curlew | Pink-headed duck
+krillion: Gastric-brooding frog | Chinese paddlefish | Saint Helena giant earwig | Lord Howe swamphen | Kangaroo Island emu | King Island emu | Spectacled cormorant | Hawaii mamo | Bonin grosbeak
+
+? Name an animal that changes color
+plankton: Chameleon | Octopus | Squid
+schooler: Cuttlefish | Arctic fox | Snowshoe hare / Hare | Flounder | Anole / Green anole | Golden tortoise beetle / Tortoise beetle | Crab spider | Seahorse | Mimic octopus | Stoat / Ermine | Ptarmigan | Tree frog / Gray tree frog
+rare: Weasel | Collared lemming | Pacific tree frog | Cuttlefish | Peppered moth | Panther chameleon | Hogfish | Parrotfish | Wrasse | Plaice | Halibut | Goldfish | Betta / Siamese fighting fish | Mahi-mahi / Dolphinfish | Hercules beetle | Reindeer (eyes) / Reindeer
+deepcut: Sea slug | Bobtail squid | Firefly squid | Hairy frogfish | Scorpionfish | Stonefish | Pacific chorus frog | Mantis (molts) | Leaf-tailed gecko | Agama / Peters's rock agama | Bearded dragon | Squirrel treefrog
+krillion: Paradise whiptail | Golden tortoise beetle | Hylid frog
+
+? Name a bird of prey
+plankton: Eagle / Bald eagle | Hawk | Falcon | Owl | Vulture
+schooler: Osprey | Peregrine falcon / Peregrine | Kestrel | Condor / California condor | Harrier | Kite | Buzzard | Golden eagle | Red-tailed hawk | Barn owl | Snowy owl | Great horned owl | Harpy eagle | Secretary bird
+rare: Merlin | Gyrfalcon | Goshawk | Sparrowhawk | Caracara | Lammergeier / Bearded vulture | Andean condor | Philippine eagle | Steller's sea eagle | Martial eagle | Crowned eagle | Bateleur | Snail kite | Swallow-tailed kite | Hobby | Saker falcon | Lanner falcon | Cooper's hawk | Sharp-shinned hawk | Burrowing owl | Eagle-owl / Eurasian eagle-owl | Turkey vulture | King vulture | Griffon vulture | Fish owl / Blakiston's fish owl
+deepcut: Laughing falcon | Bat hawk | Honey buzzard | Crane hawk | Harris's hawk | Black kite | Brahminy kite | Wedge-tailed eagle | Verreaux's eagle | Spanish imperial eagle | White-tailed eagle | Palm-nut vulture | Lappet-faced vulture | Egyptian vulture | Hooded vulture | Rüppell's vulture | Aplomado falcon | Peregrine | Northern hawk-owl | Elf owl | Pygmy owl | Spectacled owl | Great grey owl | Boreal owl | Flammulated owl
+krillion: Forest falcon | Collared forest falcon | Pied falconet | Seychelles kestrel | Mauritius kestrel | Madagascar serpent eagle | Ornate hawk-eagle | Black-and-chestnut eagle | Long-tailed hawk | Bat falcon | Orange-breasted falcon
