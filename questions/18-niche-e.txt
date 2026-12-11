@@ -1,0 +1,113 @@
+? Name a type of cheese that is not from France
+plankton: Cheddar | Mozzarella | Parmesan / Parmigiano-Reggiano | Swiss | Gouda | Feta
+schooler: Provolone | Ricotta | Mascarpone | Gorgonzola | Pecorino / Pecorino Romano | Edam | Monterey Jack / Jack | Colby | Pepper Jack | Halloumi | Manchego | Gruyere | Emmental / Emmentaler | Stilton | Havarti | Asiago | Burrata | Paneer | Cotija | Queso fresco | Cream cheese | Cottage cheese | American cheese
+rare: Fontina | Taleggio | Wensleydale | Red Leicester | Double Gloucester | Lancashire | Caerphilly | Jarlsberg | Leerdammer | Limburger | Queso Oaxaca / Oaxaca | Manouri | Kasseri | Kefalotyri | Grana Padano | Stracchino | Scamorza | Caciocavallo | Raclette | Appenzeller | Tete de Moine | Castelo Branco | Idiazabal | Mahon | Cabrales | Tilsit | Muenster | Brick | Teleme | Bryndza | Oscypek
+deepcut: Casu marzu | Gjetost / Brunost | Pule | Juustoleipa / Bread cheese | Halloumi | Danbo | Herrgardsost | Vasterbottensost | Tulum | Ezine | Chhena | Chhurpi | Queijo coalho | Queijo minas | Sakura cheese | Stinking Bishop | Cornish Yarg / Yarg | Shropshire Blue | Torta del Casar | Formaggio di fossa | Bitto | Puzzone di Moena
+krillion: Bergenost | Leipajuusto | Kashkaval | Sirene | Urda | Mish
+
+? Name an instrument you blow into
+plankton: Flute | Trumpet | Saxophone | Clarinet | Harmonica | Recorder | Trombone
+schooler: Tuba | French horn / Horn | Oboe | Bassoon | Piccolo | Bagpipes | Kazoo | Didgeridoo | Bugle | Cornet | Euphonium | Sousaphone | Pan flute / Pan pipes | Ocarina | Whistle / Tin whistle | Melodica | Conch / Conch shell | Fife | Shofar | Alphorn
+rare: Cor anglais / English horn | Contrabassoon | Flugelhorn | Mellophone | Baritone horn | Piccolo trumpet | Bass clarinet | Shakuhachi | Bansuri | Duduk | Zurna | Sheng | Hulusi | Dizi | Suona | Crumhorn | Sackbut | Serpent | Ophicleide | Wagner tuba | Slide whistle | Penny whistle | Nose flute | Jug | Hornpipe
+deepcut: Kaval | Ney | Shawm | Rackett | Cornett / Zink | Tarogato | Launeddas | Fujara | Quena | Siku | Khene | Hichiriki | Ryuteki | Bawu | Xun | Duda | Gaida | Uilleann pipes | Dulcian | Heckelphone | Sarrusophone | Lituus | Carnyx | Vuvuzela
+krillion: Aulos | Cromorne | Tenoroon
+
+? Name a type of fabric
+plankton: Cotton | Silk | Wool | Denim | Polyester | Leather | Linen
+schooler: Velvet | Nylon | Satin | Flannel | Fleece | Corduroy | Lace | Spandex / Lycra / Elastane | Rayon / Viscose | Chiffon | Cashmere | Tweed | Canvas | Suede | Jersey | Felt | Burlap / Hessian | Gingham | Muslin | Chenille | Terry cloth / Terrycloth | Tulle | Organza | Acrylic
+rare: Chambray | Seersucker | Taffeta | Twill | Poplin | Gabardine | Crepe | Georgette | Damask | Brocade | Jacquard | Calico | Chintz | Madras | Oxford cloth | Voile | Lawn | Batiste | Cheesecloth | Mohair | Angora | Alpaca | Merino | Tartan | Plaid | Houndstooth | Boucle | Microfiber | Neoprene | Gore-Tex | Kevlar | Lyocell / Tencel | Modal | Bamboo | Hemp | Jute | Pique | Sateen | Velour | Moleskin | Duck cloth / Duck
+deepcut: Bombazine | Barathea | Charmeuse | Crinoline | Dimity | Dupioni | Faille | Foulard | Grosgrain | Habotai | Loden | Marocain | Melton | Nainsook | Ottoman | Shantung | Toile | Tricot | Vicuna | Qiviut | Worsted | Zibeline | Sharkskin | Baize | Buckram | Cambric | Drill | Fustian | Kersey | Moire | Percale | Sarcenet / Sarsenet | Tarlatan | Ticking | Visca
+krillion: Samite | Dowlas | Linsey-woolsey | Paduasoy | Shalloon
+
+? Name a part of a castle
+plankton: Tower | Moat | Wall | Gate | Drawbridge | Dungeon
+schooler: Keep | Turret | Battlements | Courtyard | Great hall | Throne room | Gatehouse | Portcullis | Arrow slit / Arrowslit | Chapel | Bailey | Ramparts | Parapet | Crenellations / Crenels | Merlons | Kitchen | Armory / Armoury | Stables | Well | Barbican
+rare: Motte | Inner bailey | Outer bailey | Curtain wall | Machicolations | Murder holes | Postern / Postern gate | Sally port | Donjon | Garderobe | Solar | Buttery | Pantry | Undercroft | Wall walk / Allure | Bartizan | Embrasure | Loophole | Oubliette | Mantlet | Glacis | Ward | Bastion | Hoarding | Arrow loop | Chemise | Shell keep | Lists
+deepcut: Brattice | Corbel | Crenel | Allure | Talus | Scarp | Counterscarp | Ravelin | Hornwork | Casemate | Echauguette | Guardrobe | Forebuilding | Mural tower | Drum tower | Yett | Meurtriere
+
+? Name a famous magician or illusionist
+plankton: Harry Houdini / Houdini | David Copperfield | David Blaine | Criss Angel
+schooler: Penn and Teller / Penn / Teller | Siegfried and Roy / Siegfried / Roy | Derren Brown | Dynamo | Shin Lim | Lance Burton | Mat Franco | Justin Willman | Zach King | Uri Geller | Doug Henning | Harry Blackstone / Blackstone | Kevin James
+rare: Ricky Jay | Jean Eugene Robert-Houdin / Robert-Houdin | Howard Thurston / Thurston | Harry Kellar / Kellar | Chung Ling Soo | Dai Vernon | Paul Daniels | Tommy Cooper | Mark Wilson | The Amazing Johnathan | The Amazing Randi / James Randi | Max Maven | Jeff McBride | Lennart Green | Juan Tamariz | Ricky Jay | Collins Key | Piff the Magic Dragon / Piff | Rick Lax | Michael Carbonaro | Joshua Jay | Dan White | Blaine | Darcy Oake | Jason Latimer | Jamie Raven | Richard Jones | Cyril Takayama | Princess Tenko / Tenko
+deepcut: Giovanni Pinetti | Isaiah Hughes | Theodore Annemann | Erdnase / S. W. Erdnase | Max Malini | Cardini | Fred Kaps | Tony Slydini / Slydini | Harry Lorayne | David Berglas | Okito | Adelaide Herrmann | Alexander Herrmann | Dante | Carl Hertz | The Great Lafayette | Servais Le Roy | John Nevil Maskelyne / Maskelyne | David Devant | Chris Ramsay | Asi Wind | Eric Jones | Bill Malone
+krillion: Dedi | Pinetti | Bartolomeo Bosco / Bosco | Jean-Eugene Robert-Houdin
+
+? Name a computer keyboard key that is not a letter or number
+plankton: Space / Spacebar | Enter / Return | Shift | Backspace | Tab | Escape / Esc | Delete / Del
+schooler: Control / Ctrl | Alt / Option | Caps Lock | Command / Cmd | Windows key / Win | Home | End | Page Up / PgUp | Page Down / PgDn | Insert / Ins | Arrow keys / Up arrow / Down arrow / Left arrow / Right arrow | Function / Fn | F1 / F2 / F5 / F12 | Print Screen / PrtSc | Num Lock | Function keys
+rare: Scroll Lock | Pause / Break / Pause Break | Menu key / Context menu key | AltGr | SysRq | Fn Lock | Clear | Help | Eject | Power | Sleep | Mute | Volume up / Volume down | Super | Meta | Hyper | Compose | Backslash | Tilde | Grave / Backtick | Semicolon | Apostrophe | Bracket | Comma | Period | Slash | Minus | Equals | Plus
+deepcut: Break | Hankaku/Zenkaku | Henkan | Muhenkan | Kana | Eisu | Hyper | Cancel | Copilot key | Execute | Select | Attn | CrSel | ExSel | Erase EOF | Any key | Repeat | Rub Out | Line Feed | Here Is
+krillion: Top-Fn
+
+? Name a famous Roman (not an emperor)
+plankton: Julius Caesar / Caesar | Cicero | Mark Antony / Marc Antony / Antony | Brutus | Spartacus
+schooler: Virgil | Ovid | Horace | Seneca | Pliny the Elder | Pliny the Younger | Romulus | Remus | Cato | Pompey | Crassus | Scipio / Scipio Africanus | Cassius | Livy | Tacitus | Catullus | Lucretius | Juvenal | Sulla | Marius | Cincinnatus
+rare: Agrippa | Lepidus | Hortensius | Catiline | Clodius | Gracchus / Tiberius Gracchus / Gaius Gracchus | Cornelia | Livia | Agrippina | Messalina | Vitruvius | Galen | Terence | Plautus | Sallust | Suetonius | Martial | Petronius | Apuleius | Quintilian | Lucan | Statius | Frontinus | Varro | Ennius | Fabius Maximus / Fabius | Camillus | Coriolanus | Horatius / Horatius Cocles | Lucretia | Tarquin | Numa / Numa Pompilius | Servius Tullius
+deepcut: Appius Claudius Caecus | Manius Curius Dentatus | Regulus | Marcellus | Cato the Younger | Clodia | Fulvia | Octavia | Julia | Sejanus | Macro | Burrus | Tigellinus | Stilicho | Aetius | Boethius | Cassiodorus | Symmachus | Ammianus Marcellinus | Columella | Celsus | Pomponius Atticus / Atticus | Maecenas | Calpurnia | Porcia | Lucullus | Verres | Milo | Mucius Scaevola / Scaevola | Cloelia | Verginia
+krillion: Dentatus | Cossus | Duilius
+
+? Name a famous lighthouse
+plankton: Lighthouse of Alexandria / Pharos / Pharos of Alexandria
+schooler: Cape Hatteras | Portland Head Light / Portland Head | Peggy's Cove / Peggys Point | Eddystone | Tower of Hercules | Point Reyes | Split Rock | Lindau | Fastnet | Bell Rock | Hook Head | Cape Point | Les Eclaireurs | Bass Harbor Head | Nubble / Cape Neddick
+rare: Jeddah Light | Kopu Lighthouse | Cordouan / Phare de Cordouan | La Jument | Ar Men | Kereon | Pigeon Point | Heceta Head | Yaquina Head | Cape Disappointment | Montauk Point / Montauk | Boston Light | Sandy Hook | Cape Florida | Ponce de Leon Inlet | St. Augustine | Tybee Island | Morris Island | Bodie Island | Currituck Beach | Cape Byron | Macquarie Lighthouse | Split Point | Cape Reinga | Pointe du Raz | Hornby | Stavoren | Westerheversand | Roter Sand | Smeaton's Tower | Belle Tout | Beachy Head | South Stack | Neist Point | Skerryvore | Muckle Flugga | Fanad Head | Lanterna (Genoa) / Lanterna
+deepcut: Kõpu | Hoy High | Cape Agulhas | Green Point | Slangkop | Faro de Maspalomas | Faro di Capo Testa | Pigeon Point | Thomas Point Shoal | Stannard Rock | Spectacle Reef | Minots Ledge | Tillamook Rock / Terrible Tilly | St. George Reef | Point Arena | Old Point Loma | Makapuu | Diamond Head | Kilauea Point | Fire Island | Plum Beach | Execution Rocks | Little Red Lighthouse | Jeffrey's Hook
+krillion: Torre de Hercules | Faro de Chipiona | Dyrholaey
+
+? Name an animal that has a pouch, crop, or other built-in storage
+plankton: Kangaroo | Pelican | Koala | Hamster | Camel | Squirrel
+schooler: Wallaby | Opossum / Possum | Wombat | Chipmunk | Pigeon / Dove | Chicken | Seahorse (male) / Seahorse | Bandicoot | Sugar glider | Tasmanian devil | Quokka | Pocket gopher / Gopher | Kangaroo rat | Bilby
+rare: Pouched rat | Hamsters | Monkey (cheek pouches) / Macaque | Baboon | Echidna | Honey possum | Cuscus | Quoll | Bettong | Potoroo | Pademelon | Tree kangaroo | Water opossum / Yapok | Pocket mouse | Vulture | Hummingbird | Finch
+deepcut: Pipefish | Leafy seadragon / Seadragon | Gastric-brooding frog | Marsupial frog | Surinam toad | Darwin's frog | Mouth-brooding cichlid / Cichlid | Arowana | Jawfish | Cardinalfish | Honeypot ant | Ground squirrel | Seadragon
+krillion: Yapok | Thylacine | Diprotodon
+
+? Name a famous treehouse, fort or hideout from fiction
+plankton: Batcave | Fortress of Solitude
+schooler: The Burrow | Swiss Family Robinson treehouse / Swiss Family Treehouse | Ewok village / Endor | Hometree | Lost Boys hideout / Hangman's Tree | Magic Tree House | Kids Next Door treehouse / Treehouse | Wayne Manor | Sanctum Sanctorum | Avengers Tower / Stark Tower | Xavier's School / X-Mansion | Baxter Building | The Hall of Justice | Watchtower | Rivendell | Bag End | Hundred Acre Wood | Pooh Corner | Rabbit's house | Owl's tree house / The Wolery | Fort Kickass | Camp Half-Blood
+rare: The Hole (Fantastic Mr. Fox) | Crusoe's fort | Robin Hood's Sherwood Forest / Sherwood | Wendy House | Neverland | Fortress of Doom | Secret Seven shed | Famous Five Kirrin Island / Kirrin Island | Terabithia | Hobbit hole | Batcave | Mount Justice | Titans Tower | Hall of Doom | Teen Titans Tower | Turtle lair / The Lair | Ghostbusters firehouse / Firehouse | Swamp of Shrek / Shrek's swamp | Pride Rock | Tarzan's treehouse | Lothlorien | Lothlórien | Caras Galadhon | Kashyyyk | Tree of Souls
+deepcut: Fort Courage | Fortress of Regret | The Clubhouse (Little Rascals) / He-Man Woman Haters Club | Calvin and Hobbes treehouse / G.R.O.S.S. | Sector V | Phineas and Ferb backyard | Pippi's Villa Villekulla / Villa Villekulla | Moomin House / Moominhouse | Moominvalley | The Nest (Arrietty) | Totoro tree | Fangorn
+
+? Name something that is traditionally made of copper
+plankton: Penny | Pipes | Wire / Electrical wire | Pots / Pans | Statue of Liberty
+schooler: Coins | Plumbing | Roof / Roofing | Gutters | Mugs / Moscow Mule mug | Kettle | Bracelet | Jewelry | Cookware | Bells | Brass (alloy) | Bronze (alloy) | Circuit boards | Motors | Lightning rod | Weather vane
+rare: Saucepan | Still / Distillery still | Moonshine still | Penny (pre-1982) | Cable | Coil | Heat sink | Radiator | Boiler | Water heater | Dome | Spire | Cladding | Sheathing (ship hull) / Copper sheathing | Bathtub | Sink | Bowl | Cauldron | Fittings | Rivets | Bullets / Bullet jackets | Cymbals | Trumpet (brass) | Doorknobs | Hand rails
+deepcut: Copper bottom | Copper scroll | Copperplate engraving / Copperplate | Etching plate | Daguerreotype plate | Verdigris | Patina | Copper IUD / IUD | Antifouling paint | Shim | Tuyere | Commutator | Electrode | Mordant
+
+? Name a famous building in New York City
+plankton: Empire State Building | Chrysler Building | Statue of Liberty | One World Trade Center / Freedom Tower | Rockefeller Center
+schooler: Flatiron Building | Grand Central / Grand Central Terminal | Madison Square Garden | Guggenheim | Metropolitan Museum of Art / The Met | MoMA | Carnegie Hall | Lincoln Center | Radio City Music Hall | St. Patrick's Cathedral | United Nations / UN Headquarters | Trump Tower | Plaza Hotel / The Plaza | Waldorf Astoria | The Dakota | Woolworth Building | New York Public Library | Barclays Center | Yankee Stadium | Apollo Theater | Brooklyn Museum | Gracie Mansion | Hudson Yards | The Vessel | Oculus | 30 Rock
+rare: Seagram Building | Lever House | MetLife Building / Pan Am Building | Citigroup Center / Citicorp Center | 432 Park Avenue | Central Park Tower | Steinway Tower / 111 West 57th | One Vanderbilt | 56 Leonard / Jenga building | Hearst Tower | New York Times Building | Bank of America Tower | Ansonia | San Remo | Chelsea Hotel / Hotel Chelsea | Dakota | Cathedral of St. John the Divine | Trinity Church | Federal Hall | City Hall | Tweed Courthouse | Ellis Island | The Cloisters | Frick Collection / Frick | Morgan Library | Whitney Museum | Pennsylvania Station / Penn Station | Moynihan Train Hall | Javits Center | Little Island | The Shed | Edge | Summit One Vanderbilt
+deepcut: American Radiator Building | Sherry-Netherland | Puck Building | Singer Building | Park Row Building | 40 Wall Street / Trump Building | 70 Pine Street | Bowery Savings Bank | Brill Building | Starrett-Lehigh | Long Lines Building / 33 Thomas Street | Beekman Tower | Tudor City | Alice Tully Hall | Domino Sugar Refinery | Williamsburgh Savings Bank Tower | Stonewall Inn | McSorley's | Fraunces Tavern | Merchant's House
+krillion: Gould Memorial Library | Morris-Jumel Mansion | Wyckoff House
+
+? Name a type of cake
+plankton: Chocolate cake | Cheesecake | Carrot cake | Birthday cake | Cupcake | Red velvet
+schooler: Pound cake | Sponge cake | Angel food cake | Funfetti | Coffee cake | Black Forest | Tres leches | Lava cake / Molten chocolate cake | Upside-down cake / Pineapple upside-down cake | Bundt cake | Fruitcake | Ice cream cake | German chocolate | Victoria sponge | Swiss roll / Jelly roll | Devil's food | Lemon drizzle | Wedding cake | Chiffon cake | Crumb cake | Boston cream pie | Dump cake | Poke cake
+rare: Battenberg | Opera cake | Tiramisu | Sachertorte / Sacher torte | Dobos torte | Linzer torte | Schwarzwalder Kirschtorte | Madeira cake | Genoise | Dundee cake | Simnel cake | Christmas cake | Yule log / Buche de Noel | King cake | Hummingbird cake | Lady Baltimore cake | Smith Island cake | Doberge | Kentucky butter cake | Gooey butter cake | Lamington | Pavlova | Mille-feuille | Charlotte | Princess cake / Prinsesstarta | Kransekake | Baumkuchen | Mooncake | Castella | Basque cheesecake | Ube cake | Bibingka | Pandan cake | Japanese cheesecake
+deepcut: Prekmurska gibanica | Esterhazy torte | Malakoff | Medovik | Napoleon / Napoleonka | Kyiv cake | Ptichye moloko / Bird's milk | Spettekaka | Schichttorte | Frankfurter Kranz | Bienenstich / Bee sting cake | Gugelhupf | Panettone | Pandoro | Colomba | Torta caprese | Cassata | Simnel | Bara brith | Parkin | Eccles cake | Tottenham cake | Dundee | Bolo de rolo | Bolo rei | Sans rival | Tarta de Santiago | Basbousa | Revani | Ruske kape
+krillion: Sekacz | Krantz cake | Torta Paradiso | Bolo Souza Leao
+
+? Name a famous wall
+plankton: Great Wall of China / Great Wall | Berlin Wall | Western Wall / Wailing Wall
+schooler: Hadrian's Wall | Antonine Wall | Walls of Jericho / Jericho | Walls of Troy / Troy | Walls of Constantinople / Theodosian Walls | Wall of Babylon | The Wall (Game of Thrones) | Wall Maria | Wall Rose | Wall Sina | Mexico border wall / Border wall | Peace walls | Vietnam Veterans Memorial / The Wall | Green Monster | Wall of Death | John Lennon Wall / Lennon Wall | Wall of Love / Le mur des je t'aime
+rare: Offa's Dyke | Aurelian Walls | Servian Wall | Long Walls of Athens / Long Walls | Walls of Dubrovnik | Walls of Avila | Walls of Carcassonne / Carcassonne | Walls of Lugo | Walls of Xi'an / Xi'an city wall | Walls of Nanjing / Nanjing city wall | Great Wall of Gorgan / Red Snake | Sacsayhuaman | Great Zimbabwe | Walls of Benin / Benin Iron Walls | Kremlin Wall | Atlantic Wall | Siegfried Line / Westwall | Maginot Line | West Bank barrier / Israeli West Bank barrier | Moroccan Wall / Berm | Wall of Gog and Magog | Hadrian | Wall of Sound
+deepcut: Danevirke | Wall of Ston / Walls of Ston | Kumbhalgarh | Anastasian Wall | Wall of Severus | Limes / Limes Germanicus | Trajan's Wall | Devil's Dyke | Wat's Dyke | Grim's Ditch | Serpent's Wall / Zmievi Valy | Mur des Fermiers generaux / Wall of the Farmers-General | Thiers wall | Bulwark of Gorgan | Wall of Antoninus | Cyclopean walls / Cyclopean | Great Wall of Nemenchine
+krillion: Lochmaben | Gaocheng | Hexamilion
+
+? Name a word that is spelled the same backward as another word (like "stressed" and "desserts")
+plankton: Stressed / Desserts | Live / Evil | Star / Rats | God / Dog | Stop / Pots | Tops / Spot
+schooler: Drawer / Reward | Diaper / Repaid | Parts / Strap | Wolf / Flow | Pals / Slap | Pool / Loop | Keep / Peek | Time / Emit | Gulp / Plug | Reed / Deer | Snap / Pans | Straw / Warts | Lived / Devil | Spots / Stops | Mood / Doom | Nuts / Stun | Tip / Pit | Pots / Stop | Tub / But | Ten / Net | Bat / Tab | Bus / Sub | War / Raw | Was / Saw | Pan / Nap | Rat / Tar | Dog / God | Nap / Pan | Pal / Lap | Trap / Part | Nod / Don | Pin / Nip | Edit / Tide
+rare: Smart / Trams | Regal / Lager | Denim / Mined | Rewarder / Redrawer | Sleek / Keels | Sports / Strops | Spoons / Snoops | Doom / Mood | Keels / Sleek | Loots / Stool | Flog / Golf | Faced / Decaf | Mart / Tram | Leper / Repel | Avid / Diva | Laced / Decal | Deliver / Reviled | Dennis / Sinned | Gateman / Nametag | Stinker / Reknits | Animal / Lamina | Lever / Revel | Tool / Loot | Bard / Drab | Moor / Room | Wonk / Know | Yaps / Spay | Snug / Guns | Dial / Laid | Leek / Keel | Rail / Liar | Reel / Leer | Ward / Draw | Brag / Garb | Bats / Stab | Buns / Snub
+deepcut: Reknits / Stinker | Spacer / Recaps | Redrawer / Rewarder | Stressed / Desserts | Repaid / Diaper | Lamina / Animal | Rebut / Tuber
+
+? Name something that has a "neck"
+plankton: Giraffe | Person / Human | Bottle | Guitar
+schooler: Violin | Cello | Bass | Ukulele | Banjo | Shirt | Sweater | Vase | Flask | Swan | Horse | Goose | Ostrich | Flamingo | Turtle | Dinosaur | Brachiosaurus | Jug | Decanter | Lute | Mandolin
+rare: Neck of the woods / Woods | Isthmus | Land (neck of land) | Femur / Femoral neck | Tooth | Uterus / Cervix | Bladder | Pancreas | Gallbladder | Rib | Spoon | Axe | Golf club / Hosel | Bolt | Screw | Shoe (neck of a last) | Dress / Neckline | Volcano / Volcanic neck | Retort | Funnel | Bulb | Thermometer | Bell | Column | Anchor | Cannon
+deepcut: Erlenmeyer flask | Volumetric flask | Gourd | Squash / Butternut squash | Bowling pin | Club | Tusk | Cervical vertebra | Talus (neck of talus) | Radius (radial neck) | Humerus (surgical neck / anatomical neck) | Glans | Hair follicle | Moss capsule | Archegonium
+krillion: Diverticulum | Perfume bottle
+
+? Name a famous lefty (left-handed or left-footed) musician, artist or athlete
+plankton: Jimi Hendrix / Hendrix | Paul McCartney / McCartney | Leonardo da Vinci / da Vinci | Babe Ruth | Rafael Nadal / Nadal
+schooler: Kurt Cobain / Cobain | Phil Collins | Ringo Starr | Monica Seles | John McEnroe / McEnroe | Martina Navratilova / Navratilova | Rod Laver / Laver | Phil Mickelson / Mickelson | Bubba Watson | Lionel Messi / Messi | Diego Maradona / Maradona | Gareth Bale | Arjen Robben / Robben | Mohamed Salah / Salah | Randy Johnson | Sandy Koufax / Koufax | Clayton Kershaw / Kershaw | Lou Gehrig / Gehrig | Michael Vick | Steve Young | Ken Stabler | Boomer Esiason | Tua Tagovailoa / Tua | Brian Lara / Lara | Sourav Ganguly | Wasim Akram / Akram | Mitchell Johnson
+rare: Albert King | Dick Dale | Iommi / Tony Iommi | Elizabeth Cotten / Libba Cotten | Otis Rush | Doyle Bramhall II | Courtney Barnett | Lefty Grove | Warren Spahn | Whitey Ford | Steve Carlton | Tom Glavine | CC Sabathia | David Price | Chris Sale | Barry Bonds | Ken Griffey Jr. | Stan Musial | Reggie Jackson | Manny Pacquiao / Pacquiao | Marvin Hagler | Pernell Whitaker | Lukas Podolski | Roberto Carlos | Andy Robertson | Angelique Kerber / Kerber | Petra Kvitova / Kvitova | Goran Ivanisevic / Ivanisevic | Guillermo Vilas | Jimmy Connors / Connors | Thomas Muster | Denis Shapovalov | Ben Shelton | Ganguly | Sanath Jayasuriya / Jayasuriya | David Gower | Graeme Smith | Kumar Sangakkara / Sangakkara | Matthew Hayden | Allan Border | Adam Gilchrist / Gilchrist
+deepcut: Hans Holbein the Younger / Holbein | Paul Klee / Klee | M. C. Escher / Escher | Eric Gales

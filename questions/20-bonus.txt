@@ -1,0 +1,32 @@
+? Name a US state that begins with "M"
+plankton: Michigan | Massachusetts | Maine | Maryland | Minnesota | Mississippi | Missouri | Montana
+
+? Name a book of the Bible
+plankton: Genesis | Exodus | Psalms | Revelation | Matthew | Mark | Luke | John | Acts
+schooler: Leviticus | Numbers | Deuteronomy | Joshua | Judges | Ruth | Samuel / 1 Samuel / 2 Samuel | Kings / 1 Kings / 2 Kings | Chronicles | Ezra | Nehemiah | Esther | Job | Proverbs | Ecclesiastes | Song of Songs / Song of Solomon | Isaiah | Jeremiah | Lamentations | Ezekiel | Daniel | Jonah | Romans | Corinthians / 1 Corinthians / 2 Corinthians | Galatians | Ephesians | Philippians | Hebrews | James | Peter / 1 Peter / 2 Peter
+rare: Hosea | Joel | Amos | Obadiah | Micah | Nahum | Habakkuk | Zephaniah | Haggai | Zechariah | Malachi | Colossians | Thessalonians / 1 Thessalonians / 2 Thessalonians | Timothy / 1 Timothy / 2 Timothy | Titus | Philemon | Jude | 1 John | 2 John | 3 John
+deepcut: Tobit | Judith | Wisdom / Wisdom of Solomon | Sirach / Ecclesiasticus | Baruch | Maccabees / 1 Maccabees / 2 Maccabees | Esdras | Prayer of Manasseh | Susanna | Bel and the Dragon
+
+? Name a sign of the zodiac
+plankton: Aries | Taurus | Gemini | Cancer | Leo | Virgo | Libra | Scorpio | Sagittarius | Capricorn | Aquarius | Pisces
+deepcut: Ophiuchus
+
+? Name a Chinese zodiac animal
+plankton: Rat | Ox | Tiger | Rabbit | Dragon | Snake | Horse | Goat / Sheep / Ram | Monkey | Rooster / Chicken | Dog | Pig / Boar
+deepcut: Cat (Vietnamese zodiac) / Cat | Water buffalo / Buffalo
+
+? Name one of the Seven Dwarfs
+plankton: Doc | Grumpy | Happy | Sleepy | Bashful | Sneezy | Dopey
+
+? Name a piece in the game of chess
+plankton: King | Queen | Rook / Castle | Bishop | Knight / Horse | Pawn
+
+? Name one of Santa's reindeer
+plankton: Rudolph | Dasher | Dancer | Prancer | Vixen | Comet | Cupid | Donner / Donder | Blitzen
+deepcut: Olive (the other reindeer) / Olive
+
+? Name a day of the week in a language other than English
+plankton: Lunes | Martes | Lundi | Montag | Sabado / Sábado | Domingo | Dimanche | Sonntag
+schooler: Miercoles / Miércoles | Jueves | Viernes | Mardi | Mercredi | Jeudi | Vendredi | Samedi | Dienstag | Mittwoch | Donnerstag | Freitag | Samstag / Sonnabend | Lunedi | Martedi | Mercoledi | Giovedi | Venerdi | Sabato | Domenica | Segunda-feira | Terca-feira | Sexta-feira
+rare: Maandag | Dinsdag | Woensdag | Donderdag | Vrijdag | Zaterdag | Zondag | Mandag | Tirsdag | Onsdag | Torsdag | Fredag | Lordag / Lørdag | Sondag / Søndag | Getsuyobi | Kayobi | Suiyobi | Mokuyobi | Kinyobi | Doyobi | Nichiyobi | Poniedzialek | Wtorek | Sroda | Czwartek | Piatek | Sobota | Niedziela | Ponedelnik | Vtornik | Sreda | Chetverg | Pyatnitsa | Subbota | Voskresenye
+deepcut: Dydd Llun | Dydd Mawrth | Dydd Mercher | Dydd Iau | Dydd Gwener | Dydd Sadwrn | Dydd Sul | Maanantai | Tiistai | Keskiviikko | Torstai | Perjantai | Lauantai | Sunnuntai | Hetfo | Kedd | Szerda | Csutortok | Pentek | Szombat | Vasarnap | Pazartesi | Sali | Carsamba | Persembe | Cuma | Cumartesi | Pazar
